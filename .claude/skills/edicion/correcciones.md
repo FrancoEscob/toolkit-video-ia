@@ -1,0 +1,49 @@
+# Corregir una versión y preparar variantes
+
+Parte del encargo. Para «prueba otro título», trabaja sobre una copia del editable y deja la alternativa separada. Para «corrige el título», prepara también la pieza completa sin esperar otro OK. Conserva la versión anterior, su código, mapa y datos. Registra en `PROYECTO.md` cuál es la base de trabajo, qué versión vio la persona y qué prueba sigue abierta. Aprovecha el formato del proyecto. Una propuesta descartada nunca pasa a ser la base del próximo chat.
+
+Comprueba el segundo indicado en la copia que vio la persona, que puede no ser la última. Busca alrededor del segundo indicado, también del otro lado de la unión. Por ejemplo, a 06:12 puede haber ambiente y el clic llegar a 06:12,34 con la siguiente toma. Vuelve al original y sigue la misma palabra o gesto en el montaje actual. Si «treinta» estaba a 12,40 s y quitaste 2 s antes, ahora entra a 10,40 s. Preserva el trabajo posterior. Pregunta solo si dos interpretaciones cambian el resultado.
+
+Elige la forma más directa según el proyecto. Los auxiliares son opcionales y están en `herramientas/`. Ejecútalos desde la raíz del toolkit o con su ruta completa. Usa `--help` para revisar las opciones y una carpeta de salida nueva. Código 0 indica que pasaron los controles automáticos, 2 pide revisar los avisos de `informe.json` y 1 indica un fallo. Si el formato, el motor o el efecto quedan fuera de lo que admiten, usa la receta del editable. Un auxiliar que no sirve para ese proyecto no detiene el encargo.
+
+- **Sonido o subtítulos.** Si solo cambia la mezcla y ningún gráfico sigue el audio, conserva la imagen cuando coincidan origen temporal, duración y montaje. Un SRT externo se corrige aparte. Para sustituir la mezcla o una pista seleccionable en un MP4 compatible, usa `herramientas/actualizar-pistas.mjs`. Ejemplo con la huella completa de la base verificada, reemplazando HUELLA por el valor real, `node herramientas/actualizar-pistas.mjs --base v5.mp4 --sha256 HUELLA --mezcla mezcla.wav --cambio 372.20-372.50 --salida prueba-voz`. Para un subtítulo integrado seleccionable, cambia las opciones de mezcla y cambio por `--srt nuevo.srt`. Un texto dibujado sí requiere imagen nueva.
+- **Imagen o duración.** Para un rótulo, incluye la entrada, el texto que se reacomoda y la salida. Si cambió una fuente o un recurso, revisa todos sus usos aunque conserve el nombre. Si acortas una pausa, remapea voz, música, gráficos y subtítulos. Usa la vista por intervalo del editor si reproduce fielmente el resultado. Si el cambio visual queda en un lugar y conserva los tiempos, puedes seguir el plan de abajo. Si cambia la duración, exporta completo desde el editable.
+- **Comparación.** Muestra el antes y el después del mismo pasaje con sonido. Prioriza un solo clip local en `temporales/<proyecto>/`. Toma el antes de la base real y el después de la corrección exportada. Si la base difiere de la versión vista, aclara qué has comparado. Con `herramientas/comparar-cambio.mjs`, por ejemplo, `node herramientas/comparar-cambio.mjs --antes v5.mp4 --despues prueba.mp4 --marca-antes 372.34 --marca-despues 4 --contexto 4 --salida comparar-01`. Aquí la corrección cae en el segundo 4 de la muestra. Si comparas dos vídeos enteros, usa la posición real en cada uno. Adapta la ventana a la frase, al gesto o a la transición. Mantén la ganancia de la mezcla completa. Si no aporta una comparación en vídeo, por ejemplo al corregir un SRT externo, muestra directamente la diferencia con su tiempo.
+
+## Una animación nueva en la misma clase
+
+Ante «cambia esa animación del minuto 7 y devuélveme la clase completa», localiza el pasaje con la persona o frase que lo identifica. Haz el cambio y entrega la clase sin abrir una ronda de elección. Si pidió alternativas, interrumpe el proceso después de preparar las muestras.
+
+1. Trabaja en la copia. Revisa qué usa la escena y qué más depende de eso, incluido el zoom, los insertos aunque conserven el nombre, las fuentes y el reloj. Contrasta las huellas de los archivos y la cobertura de cámara. Separa cualquier cambio compartido. Si sigue afectando a otras escenas o no puedes delimitarlo, exporta completo. Si falta material esencial o la cámara termina antes, detén la entrega. Nunca rellenes cuadros.
+2. Usa `herramientas/reemplazar-tramo.mjs`. Para un ejemplo a 25 fps, `node herramientas/reemplazar-tramo.mjs --plan --base v5.mp4 --sha256 BASE --desde 10510 --hasta 10590 --marca 10550 --salida p`. Usa el SHA-256 registrado del máster. Cuenta cuadros desde cero. Incluye la entrada y la salida completas de la animación anterior y de la nueva. `--hasta` es el primer cuadro que debe quedar igual. Elige una marca donde la corrección se distinga de la base y, si es posible, de sus vecinos.
+3. Con el motor del proyecto renderiza solo la `ventana` de `p/plan.json`. Compón con el reloj global y guarda el MP4 limpio desde cero, solo vídeo. Usa los ajustes de exportación del editable. Si el motor da cuadros sueltos, codifícalos con FFmpeg igualando `formato` y la receta conocida. Revisa la conversión y las etiquetas de color, el reloj, los cuadros B y los grupos cerrados. Los datos `x264` del plan pueden ser parciales. Guarda el SHA-256 al crear el tramo. Regenera todos los `testigos` desde el editable actualizado como PNG RGB opacos a tamaño final en una carpeta nueva, por ejemplo `png/10550.png`. No los saques de la base.
+4. Con PLAN igual a `planSHA256` y TRAMO igual a la huella guardada, ejecuta `node herramientas/reemplazar-tramo.mjs --empalmar p/plan.json --plan-sha256 PLAN --base v5.mp4 --tramo limpio.mp4 --tramo-sha256 TRAMO --testigos png --salida v6`. Si el formato sigue siendo incompatible, el editor no reproduce bien el intervalo o el cambio excede la escena, exporta completo desde el editable.
+5. Si falla un testigo exterior, puede quedar un rótulo anterior o faltar un cambio. Mira ese lado y cuadro en las dos versiones. Si la causa es local, comprueba que la `sugerencia` cubra ambas transiciones, repite `--plan` en otra carpeta y regenera el tramo y todos los PNG. Usa las huellas nuevas y otra carpeta de salida. Si falta cámara, detente y pide el archivo de origen indicando la toma y el intervalo que falta. No entregues con una discrepancia sin resolver.
+6. Revisa `v6/video.mp4` en movimiento con sonido, desde antes de cada unión hasta después. El auxiliar contrasta paquetes, tiempos, audio, subtítulos y cada cuadro decodificado. Examina todos los márgenes regenerados entre el encargo y la ventana. Un aviso ahí puede deberse a recompresión. Si la marca es estática, verifica especialmente cuándo entra y sale el cambio. Los PNG exteriores solo cubren muestras. Anota en prosa en `PROYECTO.md` qué cambió, cómo repetirlo y qué has revisado.
+
+## Si pide variantes
+
+Comparte la base y el plan. Por cada opción guarda su número estable, nombre corto, copia de la receta con sus recursos, tramo limpio y huellas. Anota la correspondencia junto al proyecto para que otro chat pueda retomar «usa la 7». Haz un clip breve por opción con el mismo pasaje y la mezcla sincronizada de la base. Si pidió antes y después, usa `comparar-cambio.mjs` una vez por opción. Identifica los clips con el número. No montes una clase por variante.
+
+El plan usa cuadros y el comparador usa segundos. Para la base, divide la marca por los fps. Para el clip, usa `(marca - inicio del clip) / fps`. Por ejemplo, a 25 fps el pasaje [50, 150) empieza en 2 s y dura 4 s. La marca 75 cae en 3 s de la base y 1 s del clip. Con cuadros B, un corte con `-c copy` puede arrastrar cuadros de más. Para las muestras, decodifica el pasaje exacto y verifica la misma duración de imagen en todas. Ejemplo con audio y un tramo limpio que ya abarca esos cuatro segundos.
+
+```sh
+ffmpeg -n -ss 2 -i base.mp4 -t 4 -map 0:v:0 -map 0:a:0 -c:v libx264 -c:a aac original.mp4
+ffmpeg -n -i limpio-7.mp4 -ss 2 -i base.mp4 -t 4 -map 0:v:0 -map 1:a:0 -c:v libx264 -c:a aac 7.mp4
+```
+
+Para ver dos a la vez, usa `herramientas/galeria-variantes.mjs`. Ejemplo dentro de la carpeta de muestras, con TOOLKIT como ruta a este toolkit, `node TOOLKIT/herramientas/galeria-variantes.mjs --original original.mp4 --opcion "Capas=1.mp4" --opcion "Flechas=2.mp4" --salida galeria.html`. Usa los pasajes simultáneos sin rótulos. El orden fija los números. Guarda el JSON que imprime junto a la receta de cada opción. Abre el HTML local con los clips al lado. La persona te dice su elección en el chat.
+
+Al elegir, comprueba las huellas y que la base vigente siga siendo la misma. Si hubo trabajo posterior, presérvalo y vuelve a localizar el cambio en esa versión. Si el tramo limpio ya tenía calidad final, usa ese archivo y su huella. Si la muestra era de baja resolución, exporta solo la elegida desde la misma receta y guarda el SHA-256 del tramo definitivo. Regenera todos los testigos a tamaño final desde esa opción. Para comparar en movimiento, escala una copia al tamaño de la muestra y coteja el mismo pasaje con `comparar-cambio.mjs`. Confirma que se mantienen diseño, movimiento y tiempos. Empalma el tramo definitivo con su propia huella. Nunca pegues la muestra ni los rótulos del comparador en la clase.
+
+## Antes de dar el cambio por hecho
+
+Agrupa cambios cercanos. Indica qué queda fuera de la muestra. Revisa los bordes y la corrección sobre la salida real. Para detalle fino mira también a resolución de entrega. Si no puedes escuchar, dilo y deja la comparación lista. Un archivo idéntico en imagen no demuestra que el clic haya desaparecido. Ante un aviso, localiza el motivo y resuélvelo o explica el límite antes de darlo por comprobado.
+
+## Calcular una huella SHA-256
+
+Sirve en cualquier sistema.
+
+```sh
+node -e "const h=require('crypto').createHash('sha256');require('fs').createReadStream(process.argv[1]).on('data',d=>h.update(d)).on('end',()=>console.log(h.digest('hex')))" limpio.mp4
+```

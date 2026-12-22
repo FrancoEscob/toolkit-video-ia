@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estilos de edición</title>
+<style>
+  :root { color-scheme: light dark; --fondo: light-dark(#f4f3f0, #161615); --panel: light-dark(#fff, #222220); --tinta: light-dark(#1b1a18, #f1efea); --suave: light-dark(#5f5c56, #aaa69d); --fuerte: light-dark(#1b1a18, #f1efea); --sobre: light-dark(#fff, #161615) }
+  * { box-sizing: border-box }
+  body { margin: 0; background: var(--fondo); color: var(--tinta); font: 16px/1.45 system-ui, sans-serif }
+  header, main { max-width: 1320px; margin: auto; padding: 32px 24px 0 }
+  h1 { margin: 0; font-size: 28px; line-height: 1.2 }
+  header p { margin: 8px 0 24px; max-width: 62ch; color: var(--suave) }
+  form { display: flex; flex-wrap: wrap; gap: 12px; align-items: center }
+  input, select, button { font: inherit; color: inherit; border: 0; border-radius: 8px; min-height: 44px; padding: 0 14px; background: var(--panel) }
+  input { flex: 1 1 240px; max-width: 400px }
+  :focus-visible { outline: 3px solid #3478f6; outline-offset: 2px }
+  #total { color: var(--suave) }
+  main { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 24px; padding-bottom: 64px }
+  article { display: flex; flex-direction: column; background: var(--panel); border-radius: 12px; overflow: hidden }
+  .muestra { display: block; width: 100%; aspect-ratio: 16/9; object-fit: cover; background: #000 }
+  .colores { display: flex } .colores i { flex: 1 }
+  .texto { display: flex; flex-direction: column; flex: 1; padding: 16px }
+  h2 { margin: 0; font-size: 17px; line-height: 1.3 }
+  .tipo { margin: 2px 0 8px; font-size: 14px; color: var(--suave) }
+  .para { margin: 0 0 16px; font-size: 15px }
+  article button { margin-top: auto; background: var(--fuerte); color: var(--sobre); cursor: pointer }
+</style>
+</head>
+<body>
+<header>
+  <h1>Estilos de edición</h1>
+  <p>Pasa el ratón por una muestra para verla en movimiento. Copia el que te guste y pégalo en Claude junto con tu encargo.</p>
+  <form onsubmit="return false">
+    <input id="buscar" type="search" placeholder="Buscar: mapa, papel, noticias…" aria-label="Buscar estilos">
+    <select id="tipo" aria-label="Tipo de estilo">
+      <option value="">Todos</option>
+      <option value="grabado">Para vídeo grabado</option>
+      <option value="animado">Animados desde cero</option>
+      <option value="propios">Mis estilos</option>
+    </select>
+    <span id="total" role="status"></span>
+  </form>
+</header>
+<main></main>
+<script>
+const estilos = /*ESTILOS*/[];
+const llano = (t) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+const crear = (tag, clase, texto) => Object.assign(document.createElement(tag), clase && { className: clase }, texto && { textContent: texto });
+const main = document.querySelector("main"), buscar = document.querySelector("#buscar"), tipo = document.querySelector("#tipo");
+const fichas = estilos.map((e) => {
+  const ficha = crear("article"), texto = crear("div", "texto");
+  let muestra;
+  if (e.clip) {
+    muestra = Object.assign(crear("video", "muestra"), { src: e.dir + "/muestra.mp4", muted: true, loop: true, playsInline: true, preload: "none", tabIndex: 0 });
+    if (e.portada) muestra.poster = e.dir + "/portada.jpg";
+    muestra.setAttribute("aria-label", "Muestra de " + e.nombre);
+    const ver = () => muestra.play().catch(() => {}), parar = () => { muestra.pause(); muestra.load(); };
+    muestra.onmouseenter = muestra.onfocus = ver;
+    muestra.onmouseleave = muestra.onblur = parar;
+    muestra.onclick = ver;
+  } else if (e.portada) {
+    muestra = Object.assign(crear("img", "muestra"), { src: e.dir + "/portada.jpg", alt: "", loading: "lazy" });
+  } else {
+    muestra = crear("div", "muestra colores");
+    for (const c of e.colores) muestra.append(Object.assign(crear("i"), { style: "background:" + c }));
+  }
+  const boton = crear("button", "", "Copiar estilo");
+  boton.type = "button";
+  boton.setAttribute("aria-label", "Copiar estilo " + e.nombre);
+  boton.onclick = async () => {
+    const frase = `Usa el estilo estilos/${e.dir} («${e.nombre}»).`;
+    try { await navigator.clipboard.writeText(frase); boton.textContent = "Copiado"; }
+    catch { prompt("Copia esta frase:", frase); }
+    setTimeout(() => { boton.textContent = "Copiar estilo"; }, 1600);
+  };
+  texto.append(crear("h2", "", (e.num ? e.num + " · " : "") + e.nombre), crear("p", "tipo", (e.animado ? "Animado" : "Vídeo grabado") + " · " + e.formatos.join(" y ")), crear("p", "para", e.texto), boton);
+  ficha.append(muestra, texto);
+  main.append(ficha);
+  return { ficha, e, busca: llano([e.nombre, e.dir, e.texto].join(" ")) };
+});
+function filtrar() {
+  const palabras = llano(buscar.value).split(/\s+/), t = tipo.value;
+  let n = 0;
+  for (const { ficha, e, busca } of fichas) {
+    const si = palabras.every((p) => busca.includes(p)) && (!t || (t === "propios" ? e.grupo === t : t === (e.animado ? "animado" : "grabado")));
+    ficha.hidden = !si;
+    ficha.style.display = si ? "" : "none";
+    n += si;
+  }
+  document.querySelector("#total").textContent = n ? n + (n === 1 ? " estilo" : " estilos") : "Ningún estilo coincide. Prueba con otra palabra.";
+}
+buscar.oninput = tipo.onchange = filtrar;
+filtrar();
+</script>
+</body>
+</html>

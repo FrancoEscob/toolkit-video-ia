@@ -1,0 +1,17 @@
+node_modules/
+.venv/
+.DS_Store
+.env*
+
+# Tu trabajo queda en tu ordenador y no molesta al actualizar el toolkit.
+/proyectos/*
+/recursos/*
+/temporales/*
+/estilos/propios/*
+/estilos/galeria.html
+!/proyectos/.gitkeep
+!/recursos/.gitkeep
+!/temporales/.gitkeep
+!/estilos/propios/.gitkeep
+
+.claude/settings.local.json
