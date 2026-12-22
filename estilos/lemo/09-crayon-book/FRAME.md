@@ -81,7 +81,7 @@ scenes:
   - id: viaje-nubes
     kind: object
     when: "En el tramo medio de desplazamiento o descubrimiento."
-    recipe: "Acercamiento al motivo central avanzando entre nubes traslúcidas de papel con estela dorada de cera; la frase narrativa descansa abajo en cartela suave."
+    recipe: "Acercamiento al motivo central avanzando entre nubes traslúcidas de papel con un rastro dorado de cera; la frase narrativa descansa abajo en cartela suave."
   - id: cierre-pueblo
     kind: fullscreen
     when: "Al resolver la historia con un gesto cálido de cierre."

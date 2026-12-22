@@ -134,7 +134,7 @@ Abrir un objeto cotidiano por la mitad con el rigor de una lámina de divulgaci�
 
 ## Cuándo usarlo y límites
 
-Ideal para vídeos de divulgación científica, explicación de ingeniería de producto, física aplicada, eficiencia energética y periodismo técnico visual. Evítalo en anuncios impulsivos de estilo de vida o narrativas donde no haya un mecanismo físico que cortar y observar.
+Ideal para videos de divulgación científica, explicación de ingeniería de producto, física aplicada, eficiencia energética y periodismo técnico visual. Evítalo en anuncios impulsivos de estilo de vida o narrativas donde no haya un mecanismo físico que cortar y observar.
 
 ## Paleta, tipografía y superficies
 

@@ -102,7 +102,7 @@ Dar fuerza de cuento tradicional, *booktrailer* o marca artesana mediante la eco
 ## Cuándo usarlo y cuándo evitarlo
 
 - **Usos recomendados:** cuentos populares, marcas de oficio y artesanía (panaderías, bodegas, lutieres, editoriales), *booktrailers*, relatos de invierno y tradición.
-- **Evitar en:** vídeos de software, analítica moderna o publicidad hipercolorida.
+- **Evitar en:** videos de software, analítica moderna o publicidad hipercolorida.
 
 ## Composición, movimiento y transiciones
 

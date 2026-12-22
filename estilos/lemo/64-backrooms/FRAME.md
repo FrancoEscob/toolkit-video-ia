@@ -102,7 +102,7 @@ Crear inquietud sutil y atmósfera de misterio mediante la gramática del metraj
 
 ## Cuándo usarlo y límites
 
-Perfecto para avances de videojuegos de misterio, campañas de realidad alternativa (ARG), relatos de terror psicológico, vídeos de suspense y ganchos virales de intriga. Evítalo en marcas cotidianas, anuncios comerciales tradicionales o contenidos educativos que necesiten claridad amable.
+Perfecto para avances de videojuegos de misterio, campañas de realidad alternativa (ARG), relatos de terror psicológico, videos de suspense y ganchos virales de intriga. Evítalo en marcas cotidianas, anuncios comerciales tradicionales o contenidos educativos que necesiten claridad amable.
 
 ## Paleta, tipografía y superficies
 

@@ -4,7 +4,7 @@ name: Lemo Opuscar 66 · Doble exposición
 category: recorded
 formats: ["16:9", "9:16"]
 description: "Composición cinematográfica de doble exposición para grabaciones: una silueta nítida en contraluz sobre papel marfil aloja en su interior un segundo plano grabado en movimiento lento (bosque, costa o ciudad) con tipografía editorial serif."
-avoidFor: Vídeos de ritmo frenético, tutoriales técnicos con pantallas densas o comedia caricaturesca.
+avoidFor: Videos de ritmo frenético, tutoriales técnicos con pantallas densas o comedia caricaturesca.
 colors:
   ground: "#F3EFE7"
   ink: "#1B2430"
@@ -131,7 +131,7 @@ Fundir identidad y territorio en una sola imagen inolvidable: sobre un lienzo ma
 
 ## Cuándo usarlo y límites
 
-Sobresale en vídeos de marca y destino turístico, cabeceras de series y documentales, intros de videoclips, campañas de sostenibilidad y retratos editoriales. Evítalo en anuncios de respuesta directa agresiva o explicaciones técnicas con múltiples cajas de datos.
+Sobresale en videos de marca y destino turístico, cabeceras de series y documentales, intros de videoclips, campañas de sostenibilidad y retratos editoriales. Evítalo en anuncios de respuesta directa agresiva o explicaciones técnicas con múltiples cajas de datos.
 
 ## Paleta, tipografía y superficies
 

@@ -138,7 +138,7 @@ Contar historias urbanas, de servicio o de producto con la claridad inmediata de
 
 ## Cuándo usarlo y límites
 
-Excelente para campañas de servicios públicos, movilidad, sostenibilidad, identidades de evento, vídeos explicativos sin rostro humano y resúmenes de impacto. Evítalo cuando el relato exija emociones faciales sutiles o demostraciones reales de interfaz de software.
+Excelente para campañas de servicios públicos, movilidad, sostenibilidad, identidades de evento, videos explicativos sin rostro humano y resúmenes de impacto. Evítalo cuando el relato exija emociones faciales sutiles o demostraciones reales de interfaz de software.
 
 ## Paleta, tipografía y superficies
 

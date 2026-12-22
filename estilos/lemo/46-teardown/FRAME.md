@@ -134,7 +134,7 @@ Mostrar qué hay dentro de un producto de ingeniería con la elegancia de un man
 
 ## Cuándo usarlo y límites
 
-Perfecto para lanzamientos de hardware, páginas de producto, fichas técnicas en vídeo, comparativas de materiales y explicaciones de arquitectura modular. Evítalo en servicios puros donde forzar un despiece físico resulte artificioso.
+Perfecto para lanzamientos de hardware, páginas de producto, fichas técnicas en video, comparativas de materiales y explicaciones de arquitectura modular. Evítalo en servicios puros donde forzar un despiece físico resulte artificioso.
 
 ## Paleta, tipografía y superficies
 

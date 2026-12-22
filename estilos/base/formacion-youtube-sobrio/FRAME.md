@@ -3,7 +3,7 @@ version: 1
 name: Formación / YouTube Sobrio
 category: recorded
 formats: ["16:9"]
-description: Clase o vídeo largo horizontal con una persona y pantalla compartida. Para formaciones, tutoriales y explicaciones de más de 3 minutos.
+description: Clase o video largo horizontal con una persona y pantalla compartida. Para formaciones, tutoriales y explicaciones de más de 3 minutos.
 avoidFor: Reels y anuncios, donde este ritmo se siente lento.
 colors:
   ground: "#0F1115"

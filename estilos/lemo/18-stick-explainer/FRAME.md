@@ -103,7 +103,7 @@ Hacer comprensibles ideas abstractas sobre redes humanas, probabilidad, economí
 ## Cuándo usarlo y cuándo evitarlo
 
 - **Usos recomendados:** divulgación científica y sociológica, explicación de efectos red y referidos, comparaciones de escala poblacional o de clientes, ensayos visuales tipo charla.
-- **Evitar en:** testimonios íntimos, vídeos de lujo o piezas donde el producto físico deba ser protagonista.
+- **Evitar en:** testimonios íntimos, videos de lujo o piezas donde el producto físico deba ser protagonista.
 
 ## Composición, movimiento y transiciones
 

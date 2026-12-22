@@ -3,7 +3,7 @@ version: 1
 name: VSL Conversión
 category: recorded
 formats: ["16:9"]
-description: Vídeo de ventas horizontal con subtítulos siempre visibles y pruebas en pantalla. Para páginas de venta, webinars cortos y anuncios largos.
+description: Video de ventas horizontal con subtítulos siempre visibles y pruebas en pantalla. Para páginas de venta, webinars cortos y anuncios largos.
 avoidFor: Contenido orgánico de valor, donde la estructura de venta espanta.
 colors:
   ground: "#000000"

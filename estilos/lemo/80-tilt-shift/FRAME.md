@@ -142,7 +142,7 @@ Transformar ciudades, proyectos inmobiliarios, redes de transporte o logística 
 ## Composición, movimiento y transiciones
 
 - **Banda focal óptica:** renderiza la escena con saturación viva (+20 %), desenfoca las franjas superior e inferior (`blur 7 px`) y mantén completamente nítida la franja horizontal central (~35 % de la altura) donde cruza la acción principal.
-- **Ritmo stop-motion:** cuantizar la posición de tranvías y coches a 12 pasos por segundo crea el pulso juguetón característico del timelapse miniatura sin perder fluidez en el vídeo de 25 fps.
+- **Ritmo stop-motion:** cuantizar la posición de tranvías y coches a 12 pasos por segundo crea el pulso juguetón característico del timelapse miniatura sin perder fluidez en el video de 25 fps.
 - **Reserva tipográfica:** aprovecha la zona superior desenfocada con un velo crema degradado (`#F4F1EA`) para que el titular en `Overpass` ExtraBold contraste con total limpieza.
 
 ## Ejemplos concretos del estilo

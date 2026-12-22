@@ -4,7 +4,7 @@ name: Talking-Head Editorial
 category: recorded
 formats: ["9:16"]
 description: Reel de una persona hablando a cámara con subtítulos sobrios y un solo acento. Para educar, opinar o contar un caso con autoridad tranquila.
-avoidFor: Tendencias con ritmo de meme o vídeos sin una persona en cámara.
+avoidFor: Tendencias con ritmo de meme o videos sin una persona en cámara.
 colors:
   ground: "#111111"
   ink: "#F3F3F3"
@@ -84,7 +84,7 @@ estimated: [colors, typography, captions, rhythm, motion, audio]
 ---
 ## Intención
 
-Que se escuche a la persona, no al editor. El vídeo se siente como una charla bien cortada: limpio, seguro y sin trucos. El único gesto de diseño es la palabra que importa, en serif itálica y en el color de acento.
+Que se escuche a la persona, no al editor. El video se siente como una charla bien cortada: limpio, seguro y sin trucos. El único gesto de diseño es la palabra que importa, en serif itálica y en el color de acento.
 
 ## Cómo se ve
 

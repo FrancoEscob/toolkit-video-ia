@@ -139,7 +139,7 @@ Recrear la tensión elegante de los títulos de crédito gráficos de los años 
 
 ## Cuándo usarlo y límites
 
-Es idóneo para aperturas de eventos presenciales, tráileres de producto con intriga, presentaciones de ponentes y vídeos de lanzamiento donde buscas ritmo cinematográfico inmediato sin rodar con actores. No encaja en contenido educativo sosegado ni en mensajes de cercanía cotidiana, donde el dramatismo de las diagonales sobra.
+Es idóneo para aperturas de eventos presenciales, tráileres de producto con intriga, presentaciones de ponentes y videos de lanzamiento donde buscas ritmo cinematográfico inmediato sin rodar con actores. No encaja en contenido educativo sosegado ni en mensajes de cercanía cotidiana, donde el dramatismo de las diagonales sobra.
 
 ## Paleta, tipografía y superficies
 

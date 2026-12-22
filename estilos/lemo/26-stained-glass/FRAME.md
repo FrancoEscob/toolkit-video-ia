@@ -4,7 +4,7 @@ name: "Lemo Opuscar 26 · Vidriera gótica"
 category: animated
 formats: ["16:9", "9:16"]
 description: "Vidriera emplomada de catedral con teselas de vidrio cobalto, rubí, ámbar y esmeralda recorridas de izquierda a derecha por un haz de luz solar que despierta cada panel."
-avoidFor: "Tutoriales modernos, vídeos de oficina o estética minimalista blanca."
+avoidFor: "Tutoriales modernos, videos de oficina o estética minimalista blanca."
 colors:
   ground: "#141519"
   ink: "#F2E6CC"
@@ -104,7 +104,7 @@ Convertir un relato legendario, histórico o festivo en una vidriera viva que ca
 ## Cuándo usarlo y cuándo evitarlo
 
 - **Usos recomendados:** leyendas y epopeyas, historia y patrimonio, historias navideñas o de temporada, piezas solemnes de marca y cultura.
-- **Evitar en:** demos prácticas de producto, noticias diarias o vídeos humorísticos rápidos.
+- **Evitar en:** demos prácticas de producto, noticias diarias o videos humorísticos rápidos.
 
 ## Composición, movimiento y transiciones
 

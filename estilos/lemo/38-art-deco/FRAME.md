@@ -4,7 +4,7 @@ name: Lemo Opuscar 38 · Art Déco dorado
 category: animated
 formats: ["16:9", "9:16"]
 description: Simetría axial, marcos escalonados en latón, abanicos radiales y azul noche profundo. Eleva invitaciones, galas, hostelería de lujo y anuncios ceremoniales con paso pausado y precisión geométrica.
-avoidFor: Vídeos de ritmo frenético, marcas juveniles informales o contenido técnico de pantalla compartida.
+avoidFor: Videos de ritmo frenético, marcas juveniles informales o contenido técnico de pantalla compartida.
 colors:
   ground: "#0B1324"
   ink: "#F8F3E6"

@@ -102,8 +102,8 @@ Aportar peso pictórico, textura física y carga emocional a historias breves de
 
 ## Cuándo usarlo y cuándo evitarlo
 
-- **Usos recomendados:** vídeos musicales, campañas emocionales, relatos culturales, anuncios de autor, piezas de marca con fuerte atmósfera.
-- **Evitar en:** explicaciones con muchos pasos, comparativas numéricas o vídeos didácticos con esquemas finos.
+- **Usos recomendados:** videos musicales, campañas emocionales, relatos culturales, anuncios de autor, piezas de marca con fuerte atmósfera.
+- **Evitar en:** explicaciones con muchos pasos, comparativas numéricas o videos didácticos con esquemas finos.
 
 ## Composición, movimiento y transiciones
 

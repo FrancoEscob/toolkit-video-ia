@@ -4,7 +4,7 @@ name: "Lemo Opuscar 32 · Cartel serigrafiado"
 category: animated
 formats: ["16:9", "9:16"]
 description: "Cartel turístico de mediados de siglo en serigrafía de tintas planas: siluetas simplificadas a sangre, grano de pantalla y billete troquelado que cuenta la ruta."
-avoidFor: "Contenido oscuro forense o vídeos con muchas capturas de texto pequeño."
+avoidFor: "Contenido oscuro forense o videos con muchas capturas de texto pequeño."
 colors:
   ground: "#F3EAD8"
   ink: "#1F2A38"

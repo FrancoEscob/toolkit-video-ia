@@ -167,7 +167,7 @@ Convertir un lanzamiento de software, una presentación SaaS o un bloque de prod
    - `0,0–2,0 s`: doce tarjetas oscuras desordenadas flotan con deriva suave mientras un cursor cruza al centro bajo el titular «42 ventanas fuera de sitio».
    - `2,0–4,0 s`: clic central con onda expansiva lima; todas las ventanas encajan en rejilla bento 4×3 con métricas en primer plano («Un gesto ordena todo»).
    - `4,0–6,0 s`: corte limpio al monolito de lanzamiento con barrido especular, tres cifras clave (`14 ms`, `100 %`, `Local`) y barra de atajo inferior.
-2. **Bloque híbrido sobre vídeo grabado:** inserta durante 2–3 s un panel bento lateral en `#141822` con el dato que el ponente acaba de afirmar, entrando con desplazamiento vertical de 180 ms.
+2. **Bloque híbrido sobre video grabado:** inserta durante 2–3 s un panel bento lateral en `#141822` con el dato que el ponente acaba de afirmar, entrando con desplazamiento vertical de 180 ms.
 
 ## Adaptación a 16:9 y 9:16
 

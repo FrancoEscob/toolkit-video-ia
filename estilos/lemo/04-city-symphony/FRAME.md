@@ -3,7 +3,7 @@ version: 1
 name: "Lemo Opuscar 04 · Sinfonía urbana"
 category: recorded
 formats: ["16:9", "9:16"]
-description: "Montaje musical urbano en time-lapse cortado a compás exacto: estelas de luz, columnas sincronizadas por pulso y comparativas paralelas entre pasado y presente."
+description: "Montaje musical urbano en time-lapse cortado a compás exacto: rastros de luz, columnas sincronizadas por pulso y comparativas paralelas entre pasado y presente."
 avoidFor: "Explicaciones habladas con mucha información técnica donde el ritmo musical distrae de la voz."
 colors:
   ground: "#0C0D11"
@@ -92,12 +92,12 @@ Convertir la rutina de una ciudad o un espacio vivo en una partitura visual. El 
 
 ## Cuándo usarlo y cuándo evitarlo
 
-- **Usos recomendados:** vídeos de ciudad y arquitectura, cabeceras de eventos, montajes musicales de marca, resúmenes de un día en un taller o empresa.
+- **Usos recomendados:** videos de ciudad y arquitectura, cabeceras de eventos, montajes musicales de marca, resúmenes de un día en un taller o empresa.
 - **Evitar en:** piezas explicativas con locución larga o entrevistas donde la música no puede liderar el corte.
 
 ## Composición, movimiento y transiciones
 
-- **Estructura en cuatro movimientos:** amanecer panorámico con estelas cálidas, cuadrícula de 4 columnas activadas en secuencia por cada pulso del compás, pantalla partida cronológica (`1924 / HOY`) y cierre nocturno con perspectiva luminosa y titular centrado.
+- **Estructura en cuatro movimientos:** amanecer panorámico con rastros cálidos, cuadrícula de 4 columnas activadas en secuencia por cada pulso del compás, pantalla partida cronológica (`1924 / HOY`) y cierre nocturno con perspectiva luminosa y titular centrado.
 - **Tipografía seca y horaria:** marcas de hora (`06:00`, `12:00`, `24 HORAS`) en `Space Grotesk` negrita mayúsculas; subtítulos breves en una sola línea.
 - **Transiciones:** corte seco exactamente en el primer tiempo del compás y emparejamiento de movimiento (*match cut*) entre trenes, pasos de peatones y relojes.
 
@@ -105,7 +105,7 @@ Convertir la rutina de una ciudad o un espacio vivo en una partitura visual. El 
 
 Tema de ejemplo (propio): un día completo en una ciudad en 4 pulsos de 1,50 s.
 
-- **0,00 – 1,50 s (Amanecer):** horizonte azul cobalto y ámbar con estelas de tráfico cruzando la avenida (`06:00 · DESPERTAR`).
+- **0,00 – 1,50 s (Amanecer):** horizonte azul cobalto y ámbar con rastros de tráfico cruzando la avenida (`06:00 · DESPERTAR`).
 - **1,50 – 3,00 s (Pulso en 4 columnas):** cuatro tiras verticales sincronizadas (metro, paso de cebra, grúa torre y reloj) iluminándose por turno a cada cuarto de segundo.
 - **3,00 – 4,50 s (Espejo histórico):** pantalla partida `1924` en monocromo frío frente a `HOY` en ámbar cálido.
 - **4,50 – 6,00 s (Cierre nocturno):** líneas de fuga luminosas, ecualizador gráfico inferior y titular `24 HORAS EN LA CIUDAD`.

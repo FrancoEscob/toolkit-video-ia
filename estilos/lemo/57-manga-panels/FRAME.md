@@ -4,7 +4,7 @@ name: Lemo Opuscar 57 · Viñetas de manga
 category: animated
 formats: ["16:9", "9:16"]
 description: Página de cómic en blanco y negro puro con callejones blancos, viñetas en cuña, líneas cinéticas radiales, tramas de puntos (screentone) y onomatopeyas monumentales rompiendo los marcos.
-avoidFor: Vídeos corporativos serenos, presentaciones financieras con tablas densas o piezas que dependan de color de producto.
+avoidFor: Videos corporativos serenos, presentaciones financieras con tablas densas o piezas que dependan de color de producto.
 colors:
   ground: "#FAFAFA"
   ink: "#0D0D10"
@@ -131,7 +131,7 @@ estimated:
 ---
 ## Intención
 
-Trasladar la electricidad rítmica de una doble página de manga al vídeo en movimiento: blanco y negro absolutos, grises construidos solo con tramas de puntos (`screentone`), líneas de velocidad que arrastran la mirada al foco y viñetas que fracturan un solo segundo en varios ángulos sucesivos.
+Trasladar la electricidad rítmica de una doble página de manga al video en movimiento: blanco y negro absolutos, grises construidos solo con tramas de puntos (`screentone`), líneas de velocidad que arrastran la mirada al foco y viñetas que fracturan un solo segundo en varios ángulos sucesivos.
 
 ## Cuándo usarlo y límites
 

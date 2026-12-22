@@ -4,7 +4,7 @@ name: Lemo Opuscar 45 · Infografía isométrica
 category: animated
 formats: ["16:9", "9:16"]
 description: Maqueta isométrica a 30 grados con paleta editorial limpia, módulos conectados por cintas o tuberías y llamadas de datos precisas para explicar cadenas de suministro, procesos e informes anuales.
-avoidFor: Vídeos de opinión personal a cámara, tráileres de suspense oscuro o escenas con perspectiva cónica dramática.
+avoidFor: Videos de opinión personal a cámara, tráileres de suspense oscuro o escenas con perspectiva cónica dramática.
 colors:
   ground: "#F5F2EB"
   ink: "#1E293B"
@@ -134,7 +134,7 @@ Mostrar un proceso complejo de principio a fin como una maqueta limpia a vista d
 
 ## Cuándo usarlo y límites
 
-Imbatible para cadenas de suministro, trazabilidad alimentaria, logística, informes anuales de impacto, arquitectura de negocio y explicaciones de procesos paso a paso. Evítalo cuando el protagonista sea un rostro humano o cuando el vídeo requiera cortes ultrarrápidos cada medio segundo.
+Imbatible para cadenas de suministro, trazabilidad alimentaria, logística, informes anuales de impacto, arquitectura de negocio y explicaciones de procesos paso a paso. Evítalo cuando el protagonista sea un rostro humano o cuando el video requiera cortes ultrarrápidos cada medio segundo.
 
 ## Paleta, tipografía y superficies
 

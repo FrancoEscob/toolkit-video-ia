@@ -120,7 +120,7 @@ Imbatible en Reels, Shorts, anuncios de apps ágiles, onboarding gamificado, ava
 
 ## Ejemplos concretos del estilo
 
-- **Onboarding de app en 15 segundos:** Reto 1 «¡SUBE TU VÍDEO!» (archivo cae en la caja → `¡HECHO!`) → Reto 2 «¡ELIGE ESTILO!» (pieza encaja → `¡CLAVADO!`) → «¡VELOCIDAD ×2!» → Reto 3 «¡PUBLICA!».
+- **Onboarding de app en 15 segundos:** Reto 1 «¡SUBE TU VIDEO!» (archivo cae en la caja → `¡HECHO!`) → Reto 2 «¡ELIGE ESTILO!» (pieza encaja → `¡CLAVADO!`) → «¡VELOCIDAD ×2!» → Reto 3 «¡PUBLICA!».
 - **Short de producto físico:** tres pruebas rápidas de resistencia o montaje contrarreloj rematadas con puntuación `3/3`.
 
 ## Adaptación real a 16:9 y 9:16

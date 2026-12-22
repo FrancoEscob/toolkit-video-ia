@@ -95,7 +95,7 @@ Hacer visible cómo encajan distintas pruebas sobre un mismo segundo exacto. Ins
 ## Cuándo usarlo y cuándo evitarlo
 
 - **Usos recomendados:** reconstrucciones de incidentes, verificaciones de hechos (*fact-checking*), auditorías técnicas, casos de estudio con cronología precisa.
-- **Evitar en:** vídeos de opinión sin evidencia documental o relatos poéticos donde el rigor forense sobra.
+- **Evitar en:** videos de opinión sin evidencia documental o relatos poéticos donde el rigor forense sobra.
 
 ## Composición, movimiento y transiciones
 

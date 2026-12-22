@@ -104,11 +104,11 @@ estimated:
 ---
 ## Intención
 
-Convertir el montaje seco en protagonista absoluto. El texto no acompaña a la escena: *es* el golpe rítmico, intercalado con insertos gráficos mínimos que sugieren una historia de tensión sin mostrarla entera. Ideal para abrir un vídeo en los primeros tres segundos con retención máxima.
+Convertir el montaje seco en protagonista absoluto. El texto no acompaña a la escena: *es* el golpe rítmico, intercalado con insertos gráficos mínimos que sugieren una historia de tensión sin mostrarla entera. Ideal para abrir un video en los primeros tres segundos con retención máxima.
 
 ## Cuándo usarlo y límites
 
-Funciona con enorme eficacia en tráileres, avances de documentales, manifiestos de marca, intros de pódcast de misterio y anuncios de alto contraste. Evítalo en vídeos de formación detallada o marcas de bienestar donde los cortes cada segundo resulten agresivos.
+Funciona con enorme eficacia en tráileres, avances de documentales, manifiestos de marca, intros de pódcast de misterio y anuncios de alto contraste. Evítalo en videos de formación detallada o marcas de bienestar donde los cortes cada segundo resulten agresivos.
 
 ## Paleta, tipografía y superficies
 

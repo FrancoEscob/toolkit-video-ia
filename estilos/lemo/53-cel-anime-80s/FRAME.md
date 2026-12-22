@@ -4,7 +4,7 @@ name: Lemo Opuscar 53 · Anime cel años 80
 category: animated
 formats: ["16:9", "9:16"]
 description: "Estética de animación nocturna en celuloide de los años 80: cielos crepusculares índigo y magenta, lluvia sobre asfalto con reflejos de neón, sombreado plano en dos tonos, grano analógico y subtítulos amarillos con contorno negro."
-avoidFor: Presentaciones corporativas diurnas en fondo blanco o vídeos de producto minimalista clínico.
+avoidFor: Presentaciones corporativas diurnas en fondo blanco o videos de producto minimalista clínico.
 colors:
   ground: "#0B1026"
   ink: "#FFFFFF"

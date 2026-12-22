@@ -147,7 +147,7 @@ Hacer visibles las matemáticas de ondas, señales y física como si estuvieran 
 
 - **Estética de tubo CRT:** fondo verde-negro (`#060D09`), retícula de 10×6 divisiones al 12 % con eje central destacado al 28 %, y haz dibujado en doble pasada (resplandor `#39FF88` + filamento central `#E6FFF0`).
 - **Jerarquía de tres colores de instrumento:** verde fósforo para la señal principal, cian (`#56E0FF`) para la referencia/lupa y ámbar (`#FFB84D`) únicamente para el hallazgo o pico medido.
-- **Integración sobre vídeo:** puede montarse como inserto gráfico limpio sobre planos de laboratorio o cámara de profesor usando pantalla partida o recorte calibrado.
+- **Integración sobre video:** puede montarse como inserto gráfico limpio sobre planos de laboratorio o cámara de profesor usando pantalla partida o recorte calibrado.
 
 ## Ejemplos concretos del estilo
 

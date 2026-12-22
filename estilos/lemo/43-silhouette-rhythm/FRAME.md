@@ -134,7 +134,7 @@ Narrar ritmo, pertenencia y coordinación mediante el recurso más expresivo del
 
 ## Cuándo usarlo y límites
 
-Perfecto para vídeos musicales, campañas deportivas y de equipo, aperturas de festivales culturales, piezas de naturaleza y relatos sobre sincronía colectiva. No conviene cuando el espectador necesita leer interfaces, ver expresiones de rostros o inspeccionar detalles de un producto.
+Perfecto para videos musicales, campañas deportivas y de equipo, aperturas de festivales culturales, piezas de naturaleza y relatos sobre sincronía colectiva. No conviene cuando el espectador necesita leer interfaces, ver expresiones de rostros o inspeccionar detalles de un producto.
 
 ## Paleta, tipografía y superficies
 
@@ -145,7 +145,7 @@ Perfecto para vídeos musicales, campañas deportivas y de equipo, aperturas de 
 ## Composición, movimiento y transiciones
 
 - **Coreografía de fase:** fija un ciclo sinusoidal limpio ligado a los BPM de la pista (`phase = t * π * 3`). El contraste narrativo nace de desfasar una figura y acercarla progresivamente a la fase común.
-- **Reflejos y ondas:** las elipses expansivas en el agua hacen visible el pulso musical incluso cuando el vídeo se reproduce en silencio.
+- **Reflejos y ondas:** las elipses expansivas en el agua hacen visible el pulso musical incluso cuando el video se reproduce en silencio.
 - **Transiciones:** corte limpio o encadenado manteniendo la línea de horizonte constante para que la mirada nunca pierda el plano de apoyo.
 
 ## Ejemplos concretos del estilo

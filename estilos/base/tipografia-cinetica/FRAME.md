@@ -119,6 +119,6 @@ Que la frase golpee. No hay persona ni fondo que distraiga: la voz marca el ritm
 
 ## Cómo aplicarlo con HyperFrames
 
-1. `frame.md` en la raíz y transcripción con `--engine parakeet`. Los tiempos por palabra son la cuadrícula del vídeo.
+1. `frame.md` en la raíz y transcripción con `--engine parakeet`. Los tiempos por palabra son la cuadrícula del video.
 2. Cada grupo de 1 a 3 palabras es una escena `palabra`, salvo los contrastes y las cifras.
 3. Música de fondo (`bed`) a −18 dB y −13 LUFS, con un tick por énfasis.

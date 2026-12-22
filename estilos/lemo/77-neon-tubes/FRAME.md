@@ -91,7 +91,7 @@ motion:
 scenes:
   - id: encendido-gas
     kind: graphic
-    when: Al arrancar el vídeo o presentar la marca con tensión nocturna.
+    when: Al arrancar el video o presentar la marca con tensión nocturna.
     recipe: Muestra los tubos apagados sobre ladrillo oscuro (#121319) y enciende primero el marco cian con dos parpadeos breves de cebador antes de fijar la luz.
   - id: emblema-rotulo
     kind: object

@@ -130,7 +130,7 @@ Dar personalidad lúdica y entrañable a objetos cotidianos —una taza, un pan,
 
 ## Cuándo usarlo y límites
 
-Funciona estupendamente en marcas de alimentación y bebidas, cafeterías, anuncios retro, contenido familiar y vídeos cortos donde un objeto propio cobra vida con humor. Evítalo en temas técnicos serios, finanzas B2B o marcas que necesiten fotografía real del producto.
+Funciona estupendamente en marcas de alimentación y bebidas, cafeterías, anuncios retro, contenido familiar y videos cortos donde un objeto propio cobra vida con humor. Evítalo en temas técnicos serios, finanzas B2B o marcas que necesiten fotografía real del producto.
 
 ## Paleta, tipografía y superficies
 

@@ -295,7 +295,7 @@ async function main() {
       "El WAV debe conservar duración, frecuencia y canales del audio anterior.");
     rangos = intervalos(op.cambio, +wav.duration);
   } else {
-    exigir(prev.s, "No hay pista de subtítulos. Conserva el SRT externo junto al vídeo.");
+    exigir(prev.s, "No hay pista de subtítulos. Conserva el SRT externo junto al video.");
     srt = subtitulos(recurso, +prev.v.duration);
     exigir(srt !== textoSrt(base), "El subtítulo no cambió.");
   }

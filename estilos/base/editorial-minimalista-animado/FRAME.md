@@ -76,7 +76,7 @@ scenes:
   - id: persona
     kind: person
     when: La persona habla a cámara y lo que dice no necesita apoyo visual.
-    recipe: Vídeo a pantalla completa con subtítulos en el tercio inferior. Si hace falta mostrar una interfaz, va al 75 % de escala con el fondo atenuado y desenfocado detrás.
+    recipe: Video a pantalla completa con subtítulos en el tercio inferior. Si hace falta mostrar una interfaz, va al 75 % de escala con el fondo atenuado y desenfocado detrás.
   - id: objeto
     kind: object
     when: Se nombra algo concreto, como una app, un producto o un dato.
@@ -120,7 +120,7 @@ Que una idea se entienda como en una buena revista: poco en pantalla, cada cosa 
 
 - Tres objetos como máximo por escena: el texto, un objeto o gráfico y una etiqueta.
 - Cada escena dura lo que tarda en decirse su frase. Nada queda quieto más de 2 s sin motivo.
-- La transición entre escenas es un corte, una máscara o un deslizamiento corto, siempre en la misma dirección dentro del vídeo.
+- La transición entre escenas es un corte, una máscara o un deslizamiento corto, siempre en la misma dirección dentro del video.
 
 ## Cómo aplicarlo con HyperFrames
 

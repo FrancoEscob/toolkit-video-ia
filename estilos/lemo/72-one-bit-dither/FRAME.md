@@ -136,7 +136,7 @@ Contar historias de ciencia, prensa, espacio o tecnología antigua a través de 
 ## Cuándo usarlo y límites
 
 - **Úsalo en:** relatos históricos contados a través de medios (radio, fax, imprenta, teletexto), piezas sobre espacio o escenas nocturnas y ensayos visuales con sabor documental retro.
-- **Límites:** exige buena compresión de vídeo (CRF 18–19 en H.264) para que la trama no parpadee ni se empaste al subirla a redes. Evita movimientos de cámara rápidos sobre tramas de 1 px.
+- **Límites:** exige buena compresión de video (CRF 18–19 en H.264) para que la trama no parpadee ni se empaste al subirla a redes. Evita movimientos de cámara rápidos sobre tramas de 1 px.
 
 ## Composición, movimiento y transiciones
 

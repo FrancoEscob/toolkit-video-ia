@@ -139,7 +139,7 @@ Explicar teoría de juegos, selección natural, mercados, epidemias o comportami
 ## Composición, movimiento y transiciones
 
 - **Laboratorio amable:** fondo mesa crema (`#ECE6DA`), bandeja de arena (`#E3DDD1`) con cuadrícula muy tenue, agentes redondeados con ojos expresivos y rebote proporcional a su velocidad, y semillas verdes (`#4FBF8F`) como recurso limitado.
-- **Evidencia sincronizada:** la píldora oscura superior derecha (`GEN 01 → GEN 20`) y la barra apilada inferior se actualizan en cada fotograma para que el giro evolutivo se entienda incluso con el vídeo silenciado.
+- **Evidencia sincronizada:** la píldora oscura superior derecha (`GEN 01 → GEN 20`) y la barra apilada inferior se actualizan en cada fotograma para que el giro evolutivo se entienda incluso con el video silenciado.
 
 ## Ejemplos concretos del estilo
 

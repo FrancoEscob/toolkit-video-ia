@@ -9,7 +9,7 @@ import { parseArgs } from "node:util";
 
 const ayuda = `node comprobar-video.mjs archivo.mp4 [--completo] [--misma-imagen anterior.mp4]
 Sin opciones, identifica las pistas y prueba un cuadro. --completo decodifica toda la imagen y el audio.
---misma-imagen compara los paquetes de la primera pista de vídeo y sus marcas de tiempo sin recodificar.
+--misma-imagen compara los paquetes de la primera pista de video y sus marcas de tiempo sin recodificar.
 No comprueba la sincronía perceptual, el ritmo ni las decisiones del montaje.`;
 
 function correr(nombre, args) {
@@ -55,7 +55,7 @@ async function comprobar() {
   const { streams, format } = JSON.parse(correr("ffprobe", [...input, "-of", "json",
     "-show_entries", "format=size,duration:stream=index,codec_type,codec_name,width,height,r_frame_rate,avg_frame_rate,sample_rate,channels,start_time,duration,nb_frames,color_space,color_transfer:stream_disposition=attached_pic:stream_side_data=rotation"]));
   const video = streams.find(s => s.codec_type === "video" && !s.disposition?.attached_pic);
-  if (!video) throw Error("No se encontró una pista de vídeo.");
+  if (!video) throw Error("No se encontró una pista de video.");
   const audio = streams.filter(s => s.codec_type === "audio");
   const giro = video.side_data_list?.find(d => d.rotation !== undefined)?.rotation ?? 0;
   const visible = [video.width, video.height];
@@ -63,7 +63,7 @@ async function comprobar() {
   const salida = {
     bytes: Number(format.size), segundos: Number(format.duration), pistas: streams, giro,
     dimensionesTrasGiro: visible, pistasDeAudio: audio.length,
-    control: values.completo ? "Decodificación completa de vídeo y audio" : "Primer cuadro",
+    control: values.completo ? "Decodificación completa de video y audio" : "Primer cuadro",
     avisos: [],
   };
   if (video.avg_frame_rate !== video.r_frame_rate) salida.avisos.push("Las tasas de cuadros difieren. Revisa los tiempos reales antes de cortar.");

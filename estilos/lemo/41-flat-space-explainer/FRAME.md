@@ -4,7 +4,7 @@ name: Lemo Opuscar 41 · Zoom de escala plano
 category: animated
 formats: ["16:9", "9:16"]
 description: Ilustración vectorial plana y luminosa que enlaza órdenes de magnitud con un zoom continuo y una mirilla guía, pasando del cosmos a lo cotidiano y al mundo microscópico con barra de escala siempre legible.
-avoidFor: Relatos íntimos a cámara, estética fotográfica realista o vídeos sin relación espacial entre escalas.
+avoidFor: Relatos íntimos a cámara, estética fotográfica realista o videos sin relación espacial entre escalas.
 colors:
   ground: "#0B192C"
   ink: "#F4F8FB"
@@ -144,14 +144,14 @@ Ideal para divulgación científica, biología, astronomía, tecnología de semi
 ## Paleta, tipografía y superficies
 
 - **Capas de profundidad cromática:** cada orden de magnitud adopta un fondo plano distinto pero armónico —azul cósmico `#0B192C`, océano profundo `#133B5C`, verde abisal `#0F2F38`— para señalar el salto sin perder cohesión.
-- **Acentos luminosos:** coral `#F9614F` para la línea de mira y el núcleo activo, menta `#38D9A9` para etiquetas técnicas y membranas, y oro `#FBBF24` para detalles estelares o partículas.
+- **Acentos luminosos:** coral `#F9614F` para la línea de mira y el núcleo activo, menta `#38D9A9` para etiquetas técnicas y membranas, y oro `#FBBF24` para detalles de estrellas o partículas.
 - **Tipografía:** `Space Grotesk` limpia en titulares (`5,78 cqw` en 16:9) y `JetBrains Mono` en la tarjeta inferior de escala para que los exponentes (`10⁷ m`, `10⁻⁶ m`) no bailen al cambiar.
 
 ## Composición, movimiento y transiciones
 
 - **Continuidad por objetivo:** la línea punteada y el anillo de mira actúan como guía ocular antes de cada zoom, evitando desorientación.
 - **Zoom orgánico:** combina empuje lento (`1,0 → 1,3×`) durante la explicación con aceleración en el cierre del plano (`inOutCubic`) hacia el círculo de destino.
-- **Ancla persistente:** la tarjeta translúcida de escala permanece en el mismo rincón durante todo el vídeo; solo cambia el número y el subtítulo descriptivo.
+- **Ancla persistente:** la tarjeta translúcida de escala permanece en el mismo rincón durante todo el video; solo cambia el número y el subtítulo descriptivo.
 
 ## Ejemplos concretos del estilo
 

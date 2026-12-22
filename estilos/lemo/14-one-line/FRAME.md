@@ -4,7 +4,7 @@ name: "Lemo Opuscar 14 · Dibujo de un solo trazo"
 category: animated
 formats: ["16:9", "9:16"]
 description: "Animación minimalista dibujada con una única línea continua sin levantar la pluma: un objeto se transforma en el siguiente sobre papel marfil con un solo acento terracota."
-avoidFor: "Demostraciones con capturas de pantalla complejas o vídeos de datos con múltiples gráficos."
+avoidFor: "Demostraciones con capturas de pantalla complejas o videos de datos con múltiples gráficos."
 colors:
   ground: "#FBF8F1"
   ink: "#1A1816"

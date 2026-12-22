@@ -104,7 +104,7 @@ Narrar un viaje o una metáfora poética como una sucesión de estampas xilográ
 ## Cuándo usarlo y cuándo evitarlo
 
 - **Usos recomendados:** relatos de viajes, cultura japonesa y gastronomía, poesía visual, marcas de artesanía o diseño con sensibilidad editorial.
-- **Evitar en:** piezas de software, finanzas técnicas o vídeos rápidos de humor viral.
+- **Evitar en:** piezas de software, finanzas técnicas o videos rápidos de humor viral.
 
 ## Composición, movimiento y transiciones
 

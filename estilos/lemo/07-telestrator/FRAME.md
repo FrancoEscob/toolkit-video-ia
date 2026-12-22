@@ -90,11 +90,11 @@ estimated:
 ---
 ## Intención
 
-Explicar en segundos por qué ocurre una jugada decisiva. El vídeo alterna acción real con congelados limpios donde el césped se oscurece ligeramente para que el foco amarillo, el espacio libre en rojo y la trayectoria en cian se lean al instante como en una retransmisión de análisis profesional.
+Explicar en segundos por qué ocurre una jugada decisiva. El video alterna acción real con congelados limpios donde el césped se oscurece ligeramente para que el foco amarillo, el espacio libre en rojo y la trayectoria en cian se lean al instante como en una retransmisión de análisis profesional.
 
 ## Cuándo usarlo y cuándo evitarlo
 
-- **Usos recomendados:** análisis de fútbol, baloncesto o tenis, resúmenes tácticos de jornada, vídeos de entrenadores, desgloses de errores y aciertos espaciales.
+- **Usos recomendados:** análisis de fútbol, baloncesto o tenis, resúmenes tácticos de jornada, videos de entrenadores, desgloses de errores y aciertos espaciales.
 - **Evitar en:** vlogs personales o charlas sin jugadas ni diagramas de posición.
 
 ## Composición, movimiento y transiciones

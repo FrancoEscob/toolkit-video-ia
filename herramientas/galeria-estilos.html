@@ -35,7 +35,7 @@
     <input id="buscar" type="search" placeholder="Buscar: mapa, papel, noticias…" aria-label="Buscar estilos">
     <select id="tipo" aria-label="Tipo de estilo">
       <option value="">Todos</option>
-      <option value="grabado">Para vídeo grabado</option>
+      <option value="grabado">Para video grabado</option>
       <option value="animado">Animados desde cero</option>
       <option value="propios">Mis estilos</option>
     </select>
@@ -74,7 +74,7 @@ const fichas = estilos.map((e) => {
     catch { prompt("Copia esta frase:", frase); }
     setTimeout(() => { boton.textContent = "Copiar estilo"; }, 1600);
   };
-  texto.append(crear("h2", "", (e.num ? e.num + " · " : "") + e.nombre), crear("p", "tipo", (e.animado ? "Animado" : "Vídeo grabado") + " · " + e.formatos.join(" y ")), crear("p", "para", e.texto), boton);
+  texto.append(crear("h2", "", (e.num ? e.num + " · " : "") + e.nombre), crear("p", "tipo", (e.animado ? "Animado" : "Video grabado") + " · " + e.formatos.join(" y ")), crear("p", "para", e.texto), boton);
   ficha.append(muestra, texto);
   main.append(ficha);
   return { ficha, e, busca: llano([e.nombre, e.dir, e.texto].join(" ")) };

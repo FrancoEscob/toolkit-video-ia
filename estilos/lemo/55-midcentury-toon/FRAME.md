@@ -133,7 +133,7 @@ Convertir guías de puesta en marcha, centros de ayuda y demostraciones de uso e
 
 ## Cuándo usarlo y límites
 
-Perfecto para guías de configuración, centros de ayuda, tutoriales de electrodomésticos, onboarding de apps amables y vídeos explicativos familiares. Evítalo en campañas de tecnología agresiva o en narrativas oscuras de suspense.
+Perfecto para guías de configuración, centros de ayuda, tutoriales de electrodomésticos, onboarding de apps amables y videos explicativos familiares. Evítalo en campañas de tecnología agresiva o en narrativas oscuras de suspense.
 
 ## Paleta, tipografía y superficies
 

@@ -121,7 +121,7 @@ Convertir la herramienta cotidiana de análisis —la hoja de cálculo— en un 
 ## Cuándo usarlo y límites
 
 - **Úsalo en:** alfabetización de datos, desgloses financieros y de márgenes, auditorías de costes, paradojas estadísticas (como la de Simpson) y argumentos basados en pruebas cuantitativas.
-- **Límites y formato:** es un estilo **nativo en 16:9** porque requiere columnas comparadas en paralelo y una barra de fórmulas legible. Además puede insertarse como bloque de prueba de 4–6 s sobre vídeos grabados de finanzas o analítica.
+- **Límites y formato:** es un estilo **nativo en 16:9** porque requiere columnas comparadas en paralelo y una barra de fórmulas legible. Además puede insertarse como bloque de prueba de 4–6 s sobre videos grabados de finanzas o analítica.
 
 ## Composición, movimiento y transiciones
 

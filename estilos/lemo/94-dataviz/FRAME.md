@@ -148,7 +148,7 @@ Elevar gráficos de informes, estudios climáticos, macroeconomía o periodismo 
 
 ## Cuándo usarlo y límites
 
-- **Úsalo en:** periodismo de datos, informes anuales, divulgación científica y climática, análisis de mercado e insertos gráficos sobre vídeo de análisis.
+- **Úsalo en:** periodismo de datos, informes anuales, divulgación científica y climática, análisis de mercado e insertos gráficos sobre video de análisis.
 - **Límites:** cada gráfico cuenta **una sola historia** (una curva principal y dos anotaciones máximas). Si necesitas comparar seis variables a la vez, divídelo en dos planos consecutivos.
 
 ## Composición, movimiento y transiciones

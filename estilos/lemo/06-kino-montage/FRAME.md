@@ -72,7 +72,7 @@ audio:
 banned:
   - "Añadir un cuarto color fuera de negro, papel crema y rojo bermellón"
   - "Usar sombras difusas, bordes muy redondeados o degradados suaves"
-  - "Dejar titulares planos horizontales durante todo el vídeo sin tensión diagonal"
+  - "Dejar titulares planos horizontales durante todo el video sin tensión diagonal"
   - "Bajar el contraste del metraje a tonos pastel"
 measured:
   - rhythm.16:9.avgShotSec

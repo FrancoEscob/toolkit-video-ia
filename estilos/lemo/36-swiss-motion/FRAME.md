@@ -4,7 +4,7 @@ name: Lemo Opuscar 36 · Gráfica suiza en movimiento
 category: animated
 formats: ["16:9", "9:16"]
 description: Tipografía neogrotesca sobre retícula modular estricta, papel cálido, tinta negra y un solo acento bermellón. Todo se alinea con precisión salvo una ruptura deliberada que concentra la atención.
-avoidFor: Vídeos con estilo artesanal, texturas pintadas a mano o grabaciones espontáneas donde la geometría rígida reste naturalidad.
+avoidFor: Videos con estilo artesanal, texturas pintadas a mano o grabaciones espontáneas donde la geometría rígida reste naturalidad.
 colors:
   ground: "#F2EFE9"
   ink: "#141414"
@@ -100,7 +100,7 @@ scenes:
   - id: ruptura
     kind: text
     when: En el giro argumental, la conclusión o el cierre de impacto.
-    recipe: Mantén el cartel recto y ordenado durante medio segundo y cruza una única banda diagonal bermellón inclinada unos 10 grados con la frase clave en mayúsculas; nada más rompe el ángulo en todo el vídeo.
+    recipe: Mantén el cartel recto y ordenado durante medio segundo y cruza una única banda diagonal bermellón inclinada unos 10 grados con la frase clave en mayúsculas; nada más rompe el ángulo en todo el video.
 surfaces:
   background: grid
   grain: 0.03
@@ -136,7 +136,7 @@ estimated:
 ---
 ## Intención
 
-Llevar la disciplina del cartel suizo de posguerra al vídeo editorial moderno: retícula matemática visible, jerarquía asimétrica y claridad inmediata sin decoración sobrante. El ojo entiende qué manda en menos de un segundo porque cada elemento se apoya en una columna real y la única licencia —un corte diagonal o un cambio de polaridad— ocurre una sola vez para sellar la idea principal.
+Llevar la disciplina del cartel suizo de posguerra al video editorial moderno: retícula matemática visible, jerarquía asimétrica y claridad inmediata sin decoración sobrante. El ojo entiende qué manda en menos de un segundo porque cada elemento se apoya en una columna real y la única licencia —un corte diagonal o un cambio de polaridad— ocurre una sola vez para sellar la idea principal.
 
 ## Cuándo usarlo y límites
 

@@ -106,7 +106,7 @@ Desmontar mitos, explicar etimologías o dar una clase magistral breve con la fu
 ## Composición, movimiento y transiciones
 
 - **Pizarra con memoria:** base verde oscuro `#132219` con grano mineral y marco perimetral de madera; las tizas tienen tres pasadas con ligera dispersión de polvo.
-- **Arco narrativo en 3 tiempos:** escribir la idea popular → barrerla con el borrador dejando estela tenue → trazar el diagrama real sobre la huella borrada.
+- **Arco narrativo en 3 tiempos:** escribir la idea popular → barrerla con el borrador dejando un rastro tenue → trazar el diagrama real sobre la huella borrada.
 - **Transiciones:** barrido físico del borrador (1,15 s) como transición protagonista en lugar de cortes secos.
 
 ## Ejemplo ilustrativo con tiempos

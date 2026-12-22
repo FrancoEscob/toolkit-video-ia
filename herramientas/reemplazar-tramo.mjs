@@ -19,7 +19,7 @@ Los límites y la marca son cuadros globales. Para comparar en segundos, divide
 por fps. En un clip recortado resta primero el cuadro de inicio de ese clip.
 
 Renderiza con el editor original la ventana exacta del plan en MP4 H.264 avc1
-progresivo yuv420p, cadencia fija, grupos cerrados y misma receta. Solo vídeo,
+progresivo yuv420p, cadencia fija, grupos cerrados y misma receta. Solo video,
 tiempo local desde cero, composición en el tiempo global. El máster puede tener
 AAC y subtítulos mov_text. Se copian intactos. Si cambió una dependencia compartida
 o el montaje, exporta completo. Si falta material necesario, detén la entrega.
@@ -385,7 +385,7 @@ function comprobarPistas(base, salida, tramo, plan) {
       esperado[0] += a * base.formato.paso;
       esperado[1] += a * base.formato.paso;
     }
-    exigir(iguales(esperado, salida.video[i]), "Cambió contenido o tiempo del paquete de vídeo " + i + ".");
+    exigir(iguales(esperado, salida.video[i]), "Cambió contenido o tiempo del paquete de video " + i + ".");
   }
   const datos = { copiados: base.total - tramo.total, reemplazados: tramo.total };
   if (base.a) {

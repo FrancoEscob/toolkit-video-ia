@@ -103,7 +103,7 @@ banned:
   - "Mover el faldón inferior de posición entre noticias del mismo boletín"
   - "Usar esquinas muy redondeadas o estética de red social informal"
   - "Acelerar el ticker inferior hasta impedir leerlo de corrido"
-  - "Superponer más de un panel lateral simultáneo sobre el vídeo principal"
+  - "Superponer más de un panel lateral simultáneo sobre el video principal"
 measured:
   - rhythm.16:9.avgShotSec
   - typography.base.cqw.16:9
@@ -130,7 +130,7 @@ Dar a un resumen semanal, boletín de sector o parte de mercado el empaque orden
 ## Composición, movimiento y transiciones
 
 - **Arquitectura de emisión fija:** mosca superior izquierda (`INFORMATIVO` en `#D93829` + reloj), faldón inferior de dos niveles (pestaña roja de antetítulo + banda `#1E2228` de titular en `Oswald` mayúsculas con entrada de 200 ms) y ticker inferior `#0B0D10` con etiqueta ámbar `BOLETÍN`.
-- **Tres piezas modulares:** escaleta inicial de 3 bloques numerados (`01..03`), pantalla mixta (vídeo 65 % + tablero de índices 35 %) y ficha técnica comparativa (`2024 vs 2026`).
+- **Tres piezas modulares:** escaleta inicial de 3 bloques numerados (`01..03`), pantalla mixta (video 65 % + tablero de índices 35 %) y ficha técnica comparativa (`2024 vs 2026`).
 - **Transiciones:** deslizamiento horizontal seco sobre raíles (200–350 ms) y corte limpio entre bloques.
 
 ## Ejemplo ilustrativo con tiempos

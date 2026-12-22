@@ -11,15 +11,15 @@ const AYUDA = `Uso:
   node comparar-cambio.mjs --antes v5.mp4 --despues prueba.mp4 --marca-antes 372.34 \\
     --marca-despues 4 --contexto 4 --salida carpeta-nueva
 
-Prepara comparar.mp4 con sonido. Muestra un rótulo "Antes" (0,6 s), el pasaje del vídeo
-anterior, un rótulo "Después" (0,8 s) y el mismo pasaje del vídeo corregido. Los
+Prepara comparar.mp4 con sonido. Muestra un rótulo "Antes" (0,6 s), el pasaje del video
+anterior, un rótulo "Después" (0,8 s) y el mismo pasaje del video corregido. Los
 rótulos van en cuadros propios entre los pasajes y no tapan la imagen. No cambia el
 volumen de ninguna mezcla ni acelera nada: si el pasaje corregido dura distinto, cada
 uno conserva su duración.
 
 Obligatorios:
-  --antes RUTA          vídeo de referencia (la versión que vio el alumno o la actual)
-  --despues RUTA        vídeo corregido, entero o solo el tramo de prueba
+  --antes RUTA          video de referencia (la versión que vio el alumno o la actual)
+  --despues RUTA        video corregido, entero o solo el tramo de prueba
   --marca-antes S       segundo del cambio en --antes, con punto decimal (372.34)
   --salida CARPETA      carpeta nueva. Si ya existe, no se toca nada.
 
@@ -36,13 +36,13 @@ Ambos tramos usan el contexto disponible en común. Si no coinciden en ningún
 segundo alrededor de las marcas, se muestran por separado con un aviso. El informe da siempre los
 segundos reales. comparar.mp4 toma el tamaño y los cuadros por segundo de --despues
 (lado mayor hasta 1920 px, hasta 60 cuadros por segundo). Si --antes tiene otra forma,
-se añaden bandas negras sin recortar imagen. Un vídeo sin sonido queda en silencio en
+se añaden bandas negras sin recortar imagen. Un video sin sonido queda en silencio en
 su tramo.
 
 Solo lee archivos locales MP4, MOV, M4V, MKV o WebM, con 1 o 2 canales de sonido.
 Rechaza URLs, listas de reproducción y otros formatos.
 
-Deja en la carpeta comparar.mp4 e informe.json, con los tramos de cada vídeo, dónde cae
+Deja en la carpeta comparar.mp4 e informe.json, con los tramos de cada video, dónde cae
 cada uno en comparar.mp4 y el nivel medio de sonido antes y después de montarlo. Por la
 salida estándar imprime un JSON corto con lo mismo resumido. Si falla, el JSON trae
 "ok": false y "error", y no queda nada escrito.
@@ -158,7 +158,7 @@ function sondear(f, nombre) {
     fallar(`${nombre}: formato "${info.format?.format_name}" no admitido. Usa MP4, MOV, M4V, MKV o WebM.`);
   }
   const v = info.streams.find((s) => s.codec_type === "video" && !s.disposition?.attached_pic);
-  if (!v) fallar(`${nombre}: no tiene pista de vídeo.`);
+  if (!v) fallar(`${nombre}: no tiene pista de video.`);
   const duracion = Number(info.format.duration);
   if (!(duracion > 0)) fallar(`${nombre}: no pude leer la duración.`);
   const pistasAudio = info.streams.filter((s) => s.codec_type === "audio");
@@ -207,7 +207,7 @@ function tramo(v, marca, desdeRel, hastaRel, rotulo) {
   if (desde + duracion > v.duracion + 1e-6) duracion = Math.floor((v.duracion - desde) * F + 1e-6) / F;
   if (duracion < 2 / F) fallar(`el tramo de ${v.nombre} queda en ${r6(hasta - desde)} s. Revisa la marca y --cambio-duracion.`);
   if (pedido[0] < 0 || pedido[1] > v.duracion) {
-    avisos.push(`El tramo de ${basename(v.ruta)} se recortó al vídeo: va de ${r6(desde)} a ${r6(desde + duracion)} s, no de ${r6(pedido[0])} a ${r6(pedido[1])} s.`);
+    avisos.push(`El tramo de ${basename(v.ruta)} se recortó al video: va de ${r6(desde)} a ${r6(desde + duracion)} s, no de ${r6(pedido[0])} a ${r6(pedido[1])} s.`);
   }
   return { rotulo, desde, duracion, marca };
 }
@@ -231,7 +231,7 @@ const par = (x) => Math.max(2, Math.round(x / 2) * 2);
 W = par(W * escala);
 H = par(H * escala);
 if (Math.abs(a.ancho / a.alto - W / H) > 0.01) avisos.push(`${basename(a.ruta)} tiene otra forma (${a.ancho}×${a.alto}). Se añadieron bandas negras para mostrarlo entero.`);
-if (Math.abs(a.fpsNum - F) > 0.01) avisos.push(`Los vídeos tienen distintos cuadros por segundo (${a.fps} y ${d.fps}). comparar.mp4 usa ${fps}.`);
+if (Math.abs(a.fpsNum - F) > 0.01) avisos.push(`Los videos tienen distintos cuadros por segundo (${a.fps} y ${d.fps}). comparar.mp4 usa ${fps}.`);
 const hz = d.audio?.hz || a.audio?.hz || 48000;
 const canales = Math.max(a.audio?.canales ?? 1, d.audio?.canales ?? 1);
 for (const v of [a, d]) {

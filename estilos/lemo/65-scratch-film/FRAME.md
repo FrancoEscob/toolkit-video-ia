@@ -4,7 +4,7 @@ name: Lemo Opuscar 65 · Cine rayado directo
 category: animated
 formats: ["16:9", "9:16"]
 description: "Animación experimental directa sobre emulsión negra de 35 mm con perforaciones laterales visibles y trazos rascados a mano a 12 fps en blanco cálido, cian y ámbar para historias nocturnas, música y paso de lo singular a lo colectivo."
-avoidFor: Demostraciones comerciales de producto en fondo blanco, tablas de datos corporativos o vídeos explicativos con mucho texto.
+avoidFor: Demostraciones comerciales de producto en fondo blanco, tablas de datos corporativos o videos explicativos con mucho texto.
 colors:
   ground: "#08080B"
   ink: "#FFF8E7"
@@ -90,7 +90,7 @@ scenes:
   - id: marca-individual
     kind: graphic
     when: Al seguir a un único organismo, señal o impulso moviéndose en la oscuridad.
-    recipe: Dibuja sobre emulsión negra `#08080B` con perforaciones de película avanzando en los bordes; traza el sujeto con doble pasada nerviosa rascada a 12 fps (marfil y cian) dejando una estela de chispas en su trayectoria.
+    recipe: Dibuja sobre emulsión negra `#08080B` con perforaciones de película avanzando en los bordes; traza el sujeto con doble pasada nerviosa rascada a 12 fps (marfil y cian) dejando un rastro de chispas en su trayectoria.
   - id: enjambre-corriente
     kind: fullscreen
     when: Al abrir el plano y revelar que esa marca individual forma parte de un sistema inmenso en movimiento.

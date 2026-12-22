@@ -150,7 +150,7 @@ Sobresale en piezas educativas de economía, finanzas, estrategia empresarial, c
 
 - **Lógica constructiva:** las barras crecen desde la línea base, los círculos escalan desde su centro y las divisiones de pantalla se deslizan como paneles de madera pintada (`outExpo`, `450–900 ms`).
 - **Contraste binario:** la mitad clara frente a la mitad negra hace obvia la diferencia entre dos modelos sin necesidad de explicar con párrafos largos.
-- **Disciplina de color:** cada color tiene un papel fijo dentro del vídeo (por ejemplo azul = lineal/base, rojo = compuesto/crecimiento, amarillo = punto de inflexión).
+- **Disciplina de color:** cada color tiene un papel fijo dentro del video (por ejemplo azul = lineal/base, rojo = compuesto/crecimiento, amarillo = punto de inflexión).
 
 ## Ejemplos concretos del estilo
 
@@ -164,7 +164,7 @@ Sobresale en piezas educativas de economía, finanzas, estrategia empresarial, c
 
 ## Cómo aplicarlo en producción
 
-1. Asigna un significado constante a rojo, amarillo y azul antes de montar la primera escena y no lo cambies a mitad del vídeo.
+1. Asigna un significado constante a rojo, amarillo y azul antes de montar la primera escena y no lo cambies a mitad del video.
 2. Mantén los números grandes (`6,88 cqw` en 16:9) y limita las frases de apoyo a una sola línea por bloque.
 3. Usa cortes limpios al compás entre el desarrollo, la comparativa y el cartel final.
 

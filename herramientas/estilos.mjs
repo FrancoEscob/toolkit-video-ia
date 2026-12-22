@@ -238,7 +238,7 @@ if (values.validar) {
   const cabecera = "| Carpeta | Nombre | Tipo | Formatos | Para qué |\n| --- | --- | --- | --- | --- |\n";
   writeFileSync(join(raiz, "INDICE.md"), `# Índice de estilos
 
-Generado con \`node herramientas/estilos.mjs\`. No lo edites a mano. «Grabado» es para vídeo con cámara y «animado» para piezas dibujadas desde cero. Los estilos propios están en \`estilos/propios/\` y no aparecen aquí.
+Generado con \`node herramientas/estilos.mjs\`. No lo edites a mano. «Grabado» es para video con cámara y «animado» para piezas dibujadas desde cero. Los estilos propios están en \`estilos/propios/\` y no aparecen aquí.
 
 ## Base
 

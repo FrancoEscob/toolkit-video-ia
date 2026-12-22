@@ -3,14 +3,17 @@ node_modules/
 .DS_Store
 .env*
 
-# Tu trabajo queda en tu ordenador y no molesta al actualizar el toolkit.
+# Tu trabajo queda en tu computadora y no molesta al actualizar el toolkit.
 /proyectos/*
 /recursos/*
+/referencias/*
+/herramientas/bin/
 /temporales/*
 /estilos/propios/*
 /estilos/galeria.html
 !/proyectos/.gitkeep
 !/recursos/.gitkeep
+!/referencias/.gitkeep
 !/temporales/.gitkeep
 !/estilos/propios/.gitkeep
 

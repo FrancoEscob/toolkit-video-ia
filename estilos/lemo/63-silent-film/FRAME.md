@@ -4,7 +4,7 @@ name: Lemo Opuscar 63 · Cine mudo años 20
 category: recorded
 formats: ["16:9", "9:16"]
 description: "Edición de grabaciones en estética de cine mudo de los años 20: blanco y negro sepia de alto contraste, cadencia a 18 fps, trepidación de ventanilla, rayas verticales, viñeta profunda y cartelas ornamentales de intertítulo."
-avoidFor: Vídeos con locución rápida continua a cámara, demostraciones de software o marcas tecnológicas futuristas.
+avoidFor: Videos con locución rápida continua a cámara, demostraciones de software o marcas tecnológicas futuristas.
 colors:
   ground: "#151310"
   ink: "#F4EEDB"

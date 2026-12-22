@@ -111,7 +111,7 @@ banned:
   - "Más de un dato numérico destacado en la misma frase"
   - "Animaciones de rebote infantil o brillos de neón en los titulares"
   - "Cortar un plano de prueba gráfica antes de 1,8 s de lectura"
-  - "Dejar la pantalla sin contexto escrito cuando el vídeo se ve en silencio"
+  - "Dejar la pantalla sin contexto escrito cuando el video se ve en silencio"
 measured:
   - rhythm.16:9.avgShotSec
   - typography.base.cqw.16:9

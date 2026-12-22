@@ -4,7 +4,7 @@ name: Lemo Opuscar 58 · RPG en píxel 16-bit
 category: animated
 formats: ["16:9", "9:16"]
 description: "Arte en píxel 16-bit renderizado a baja resolución (320×180) y escalado 4× sin suavizado, con paleta cerrada de consola, cuadro de diálogo azul con borde blanco, cursor parpadeante y pantalla de mapa y guardado."
-avoidFor: Vídeos corporativos sobrios, marcas de lujo clásico o tutoriales que requieran mostrar interfaces web modernas en alta definición.
+avoidFor: Videos corporativos sobrios, marcas de lujo clásico o tutoriales que requieran mostrar interfaces web modernas en alta definición.
 colors:
   ground: "#131836"
   ink: "#FFF1E8"

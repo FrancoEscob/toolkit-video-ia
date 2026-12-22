@@ -74,7 +74,7 @@ audio:
 banned:
   - "Cortar o reiniciar el reloj maestro durante la secuencia"
   - "Usar tipografías proporcionales que salten de ancho al cambiar los dígitos"
-  - "Rellenar las celdas del mosaico con vídeo repetido o decorativo sin etiqueta"
+  - "Rellenar las celdas del mosaico con video repetido o decorativo sin etiqueta"
   - "Tapar la cámara central cuando el reloj llega a cero"
   - "Añadir subtítulos largos sobre la rejilla de nueve cámaras"
 measured:

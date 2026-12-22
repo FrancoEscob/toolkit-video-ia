@@ -1,0 +1,32 @@
+# Instala y prueba el kit desde cero en Windows, macOS y Linux.
+name: Instalación
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["herramientas/**", "package*.json", ".github/workflows/**"]
+permissions:
+  contents: read
+jobs:
+  instalar:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22 }
+      - name: FFmpeg
+        shell: bash
+        run: |
+          case "$RUNNER_OS" in
+            Linux) sudo apt-get update -q && sudo apt-get install -yq ffmpeg ;;
+            macOS) brew install ffmpeg ;;
+            Windows) choco install ffmpeg -y --no-progress ;;
+          esac
+      - run: npm run instalar
+      - name: Segunda vez, sin repetir descargas
+        run: npm run instalar

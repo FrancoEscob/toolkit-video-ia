@@ -134,7 +134,7 @@ Aprovechar la claridad universal de las hojas de instrucciones de montaje escand
 
 ## Cuándo usarlo y límites
 
-Ideal para guías de configuración, centros de ayuda, instrucciones de seguridad, onboarding de producto físico o digital y tutoriales breves que deben entenderse a la primera en cualquier idioma. No encaja en marcas de lujo sensorial ni en vídeos de suspense.
+Ideal para guías de configuración, centros de ayuda, instrucciones de seguridad, onboarding de producto físico o digital y tutoriales breves que deben entenderse a la primera en cualquier idioma. No encaja en marcas de lujo sensorial ni en videos de suspense.
 
 ## Paleta, tipografía y superficies
 

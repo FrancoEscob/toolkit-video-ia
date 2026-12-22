@@ -17,7 +17,7 @@ ffmpeg -n -ss 2 -i base.mp4 -t 4 -map 0:v:0 -map '0:a:0?' -c:v libx264 -c:a aac 
 El original y los clips deben estar al lado del HTML o en subcarpetas. Repite
 --opcion en el orden de la propuesta. Guarda el JSON de salida con la receta y
 la huella del tramo limpio de cada variante. Abre el HTML en el navegador.
-Solo se crea el HTML. No se copian ni suben vídeos. 0 listo, 1 fallo.`;
+Solo se crea el HTML. No se copian ni suben videos. 0 listo, 1 fallo.`;
 
 async function leer(raiz, archivo, nombre, numero) {
   const f = realpathSync(archivo);
@@ -32,7 +32,7 @@ async function leer(raiz, archivo, nombre, numero) {
   const videos = JSON.parse(r.stdout).streams.filter(s => s.codec_type === "video");
   const [v] = videos;
   if (videos.length !== 1 || v.codec_name !== "h264" || +v.start_time !== 0 || !(+v.duration > 0)) {
-    throw Error("Se necesita un vídeo H.264 desde cero por clip.");
+    throw Error("Se necesita un video H.264 desde cero por clip.");
   }
   const hash = createHash("sha256");
   for await (const bytes of createReadStream(f)) hash.update(bytes);
@@ -231,7 +231,7 @@ input{order:3;flex-basis:100%}
 <body><main>
 <h1>Comparar variantes</h1>
 <section>${panel}${panel}</section>
-<footer><button id="play">Reproducir</button><input type="range" min="0" step="0.001" value="0" id="tiempo" aria-label="Posición de ambos vídeos"><output></output></footer>
+<footer><button id="play">Reproducir</button><input type="range" min="0" step="0.001" value="0" id="tiempo" aria-label="Posición de ambos videos"><output></output></footer>
 <p id="aviso" role="alert"></p>
 <p id="pedido" aria-live="polite"></p>
 <ol aria-label="Elige qué ver en A y B"></ol>

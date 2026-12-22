@@ -144,14 +144,14 @@ Explicar cómo funciona un producto físico, un dispositivo o un sistema complej
 
 ## Cuándo usarlo y límites
 
-- **Úsalo en:** recorridos de especificaciones técnicas, lanzamientos de hardware, ferias, vídeos de arquitectura de producto y comparativas de componentes.
+- **Úsalo en:** recorridos de especificaciones técnicas, lanzamientos de hardware, ferias, videos de arquitectura de producto y comparativas de componentes.
 - **Límites:** funciona mejor con 3 o 4 subsistemas bien diferenciados. Si intentas señalar 10 piezas a la vez, las líneas guía se cruzan y la telemetría deja de leerse.
 
 ## Composición, movimiento y transiciones
 
 - **Luz y capas:** fondo abisal (`#050B14`) con foco radial azul petróleo (`#0C2136`), suelo de rejilla en perspectiva, líneas de barrido muy sutiles (cada 4 px) y malla emisiva en cian (`#39E5FF`) reservando el ámbar (`#FF8A3D`) para el núcleo energético o la métrica principal.
 - **Animación de fijación:** las esquinas de cada retícula se contraen desde 38 px hasta 22 px con curva `easeOutExpo`, seguidas por la línea quebrada y el panel semitransparente (`rgba(7,19,32,0.86)`).
-- **Superposición sobre vídeo grabado:** se puede aplicar como capa HUD sobre planos oscuros de producto real usando modo de fusión `screen` para las líneas y manteniendo los paneles al 85 % de opacidad.
+- **Superposición sobre video grabado:** se puede aplicar como capa HUD sobre planos oscuros de producto real usando modo de fusión `screen` para las líneas y manteniendo los paneles al 85 % de opacidad.
 
 ## Ejemplos concretos del estilo
 

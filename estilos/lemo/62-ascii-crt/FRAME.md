@@ -4,7 +4,7 @@ name: Lemo Opuscar 62 · Terminal ASCII en CRT
 category: animated
 formats: ["16:9", "9:16"]
 description: "Monitor retro de fósforo verde sobre negro profundo con líneas de barrido CRT, halo luminoso, registros escritos carácter a carácter, ondas de telemetría y dibujos en arte ASCII con cursor parpadeante."
-avoidFor: Campañas de alimentación, moda cálida o vídeos dirigidos a público general que rechace estética técnica de consola.
+avoidFor: Campañas de alimentación, moda cálida o videos dirigidos a público general que rechace estética técnica de consola.
 colors:
   ground: "#040C07"
   ink: "#39FF88"
@@ -129,7 +129,7 @@ Perfecto para herramientas de desarrollo, lanzamientos de software técnico, cie
 
 1. Comprueba siempre que tu arte ASCII usa una fuente estrictamente monoespaciada y alinea espacios con exactitud.
 2. Mantén las scanlines finas (`2 px` oscuros cada `4 px`) para que la compresión H.264 no genere muaré molesto.
-3. Acompaña la escritura con tecleo sutil y deja `0,8 s` de calma con el cursor parpadeando al final del vídeo.
+3. Acompaña la escritura con tecleo sutil y deja `0,8 s` de calma con el cursor parpadeando al final del video.
 
 ## Crédito
 

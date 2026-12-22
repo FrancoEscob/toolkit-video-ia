@@ -103,7 +103,7 @@ Cada afirmación trae su prueba a la vista. El ritmo es alto pero no caótico: c
 ## Cómo se ve
 
 - Subtítulos en mayúsculas y condensados, de 1 a 3 palabras, que aparecen con un pop corto. El número o la promesa va en una caja verde con letra negra.
-- Las pruebas (captura de un resultado, un mensaje de un cliente o el panel) entran como tarjeta clara con esquinas de 24 px y sombra suave, sobre el vídeo, durante 1,2 a 2 s.
+- Las pruebas (captura de un resultado, un mensaje de un cliente o el panel) entran como tarjeta clara con esquinas de 24 px y sombra suave, sobre el video, durante 1,2 a 2 s.
 - Un punch-in de 12% cada 3 s aproximadamente y whips entre bloques de ideas.
 
 ## Reglas de corte

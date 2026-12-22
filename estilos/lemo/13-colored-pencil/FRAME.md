@@ -103,7 +103,7 @@ Explicar procesos invisibles de la naturaleza, el cuerpo o la ciencia con la cla
 ## Cuándo usarlo y cuándo evitarlo
 
 - **Usos recomendados:** divulgación científica, cortes anatómicos y botánicos, explicaciones de procesos subterráneos o microscópicos, contenido educativo de calidad editorial.
-- **Evitar en:** ventas impulsivas, noticias políticas o vídeos de entretenimiento rápido.
+- **Evitar en:** ventas impulsivas, noticias políticas o videos de entretenimiento rápido.
 
 ## Composición, movimiento y transiciones
 

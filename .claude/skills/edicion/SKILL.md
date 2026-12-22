@@ -1,6 +1,6 @@
 ---
 name: edicion
-description: Edita, crea, retoma o corrige vídeos en local. Úsala para reels, clases, vídeos de venta, subtítulos, gráficos y animaciones desde cero, y cuando pidan aplicar un estilo a un vídeo o cambiar algo de una versión anterior.
+description: Edita, crea, retoma o corrige videos en local. Úsala para reels, clases, videos de venta, subtítulos, gráficos y animaciones desde cero, y cuando pidan aplicar un estilo a un video o cambiar algo de una versión anterior.
 ---
 
 # Edición
@@ -25,9 +25,9 @@ Manda el encargo puntual, después el estilo del proyecto y por último el de `e
 - Si nombra uno, lee su `FRAME.md` y mira la muestra. Copia ese archivo como `frame.md` en la raíz de la composición y anota de dónde salió. El editable usa siempre su copia.
 - Si pide ayuda para elegir, propón dos o tres del índice que encajen con su material y explica en qué se diferencian con palabras sencillas. Para que los vea, dile que abra `estilos/galeria.html`. Cuando elija, prepara una muestra corta y espera a que le guste antes de editar toda la pieza.
 - Si no menciona estilo, propón una dirección propia o el que mejor encaje, dilo y sigue.
-- Si quiere copiar el estilo de un vídeo, crear uno o mezclar varios, usa la guía `crear-estilo`.
+- Si quiere copiar el estilo de un video, crear uno o mezclar varios, usa la guía `crear-estilo`.
 
-Las tipografías de los estilos están en Google Fonts. Baja los archivos que uses a `fuentes/`, dentro de la composición, y decláralos con `@font-face`. Así el vídeo sale igual en otro ordenador y sin conexión.
+Las tipografías de los estilos están en Google Fonts. Baja los archivos que uses a `fuentes/`, dentro de la composición, y decláralos con `@font-face`. Así el video sale igual en otra computadora y sin conexión.
 
 De `frame.md` salen los invariantes. La escena la inventas en «Elige qué mostrar».
 
@@ -37,7 +37,7 @@ Mantén `PROYECTO.md` en la raíz de cada trabajo. Registra el encargo, los perm
 
 Usa `temporales/<proyecto>/` para lo descartable y `recursos/` para lo que sirve a varios proyectos. No mezcles material de clientes distintos.
 
-Si el editable va a salir de este ordenador, sigue «Proyecto portable» de la guía `entrega`.
+Si el editable va a salir de esta computadora, sigue «Proyecto portable» de la guía `entrega`.
 
 ## Monta lo que pide el material
 
@@ -56,8 +56,8 @@ Escucha también el interior de las tomas. Una transcripción puede convertir «
 Antes de diseñar gráficos, escribe en `PROYECTO.md`, en 2 a 4 líneas, qué tiene que entender alguien sin sonido, qué escena inventas para eso y por qué sirve para la idea de este clip. Busca la idea en el remate o la regla que deja el clip, no solo en las cifras que se dicen, y parte de su forma: un umbral, una pérdida que crece o un reparto piden imágenes distintas. Las cifras entran como caso dentro de esa escena. Del estilo respeta los invariantes. La escena, el objeto, la metáfora y la composición los inventas para cada pieza. No reproduzcas lo que el FRAME.md marca como ejemplo de la referencia, salvo pedido expreso. Si el estilo no lo separa, trata como ejemplo todo objeto, metáfora u orden de construcción concreto, aunque figure entre sus reglas. Contrasta el plan con esos ejemplos y con la tanda antes de animar. Retoma tu objeto si vuelve la idea. Los componentes locales son opcionales. Si falta una pantalla real, anota el minuto y lo que falta. No la simules. Si se explica una acción, muestra qué se mueve, qué cambia y por qué. Si el gráfico ya se entiende, deja tiempo para leer. No hace falta añadir movimiento por segundo.
 
 - En una clase larga con cortes de batería, ordena los archivos por lo que se oye al final y al retomar. Alinea cada bloque con el guion, elige la toma completa si se repite una frase y marca los pasajes que falten. Para una clase sobre fondo blanco, deja al docente a un lado y construye el diagrama paso a paso al ritmo de la explicación. Comprueba que se lea antes de avanzar.
-- En YouTube, abre con la pregunta o demostración que resuelve el vídeo. Edita por capítulos y revisa los empalmes en el montaje completo. Calcula las marcas de capítulos y el SRT, si corresponde, después del último corte.
-- En un vídeo de venta (VSL), coloca cada testimonio autorizado junto a la afirmación que respalda. Conserva quién habla, condiciones, plazo y alcance del resultado. Verifica oferta, precio y llamada a la acción contra la fuente.
+- En YouTube, abre con la pregunta o demostración que resuelve el video. Edita por capítulos y revisa los empalmes en el montaje completo. Calcula las marcas de capítulos y el SRT, si corresponde, después del último corte.
+- En un video de venta (VSL), coloca cada testimonio autorizado junto a la afirmación que respalda. Conserva quién habla, condiciones, plazo y alcance del resultado. Verifica oferta, precio y llamada a la acción contra la fuente.
 - En un reel hablado, comprueba el gancho en los primeros tres segundos. Para 9:16, sigue al hablante sin cortar gestos. Mantén visible el rostro si la persona explica, cuenta su caso o vende. Coloca texto y gráficos fuera de los controles de la plataforma. Si se menciona un cambio de precio, dibuja la comparación con las cifras y unidades verificadas. Haz entrar el valor nuevo cuando se dice.
 - Para una pieza original sin voz, monta una secuencia con duraciones según el formato pedido. Usa el logo y las capturas disponibles o diseña los planos desde cero. Dales tiempo de lectura. Si hay música, escucha sus acentos antes de mezclar. Si el detector no encuentra pulsos, marca a oído los cambios o sigue la acción. Omite la transcripción y los subtítulos de voz. También puedes trabajar en silencio.
 
@@ -73,19 +73,19 @@ Para ilustraciones, diagramas o movimientos que dependen de la voz cuadro a cuad
 
 El auxiliar `herramientas/revisar-cortes.mjs` prepara clips con sonido, hojas y marcas de cada corte. Desde la raíz del toolkit, por ejemplo, `node herramientas/revisar-cortes.mjs --video clase.mp4 --cortes 2.4,6.52 --salida control-v1`. Pásale los segundos reales de la exportación a cadencia constante. Con `--audio` marcas empalmes de voz desplazados y con `--dudas` un tropiezo dentro de una toma. Adapta la ventana y el recorte con `--help`. Puedes hacer tu propio control, en especial si la cadencia varía. Generar hojas o clips no cuenta como revisarlos.
 
-1. Usa el mapa del montaje para recorrer **todos los cortes**, incluso los automáticos. Mira los primeros y últimos fotogramas de cada tramo, incluidos el inicio y el final del vídeo. En cada empalme, pon lado a lado los últimos cuadros que quedan de un plano y los primeros del siguiente. Si preparas hojas de contacto, numera los cortes y abre todas las hojas.
+1. Usa el mapa del montaje para recorrer **todos los cortes**, incluso los automáticos. Mira los primeros y últimos fotogramas de cada tramo, incluidos el inicio y el final del video. En cada empalme, pon lado a lado los últimos cuadros que quedan de un plano y los primeros del siguiente. Si preparas hojas de contacto, numera los cortes y abre todas las hojas.
 2. Mira unos segundos antes y después de cada unión a velocidad normal, con sonido si lo hay. Dos cuadros pueden coincidir con la mirada baja y aun así, al reproducirlos, verse al hablante levantar la cabeza y tomar aire antes de cada frase. Recorta esos preparativos repetidos sin comerte la primera sílaba, cortar un gesto ni quitar una pausa expresiva. Revisa también cambios de encuadre, rótulos y cuadros sueltos.
 3. Comprueba los cortes en el archivo exportado. Tras un ajuste, vuelve a mirar la unión y los límites afectados. Anota en `PROYECTO.md` cuántos cortes has revisado del total y qué ha quedado pendiente. Si solo puedes inspeccionar fotogramas y escuchar el audio por separado, hazlo y avisa de que falta comprobar el movimiento a velocidad normal.
 
 ## Prueba y corrige
 
-Incluye unos segundos antes y después del tramo difícil en la prueba. Por ejemplo, para una composición SDR a 30 fps, `hyperframes render . --start 8 --end 13 --workers 1 --output prueba.mp4`. Mira la prueba con sonido si lo hay. Corrige y repite antes de renderizar el vídeo completo. En trabajos largos prueba también una escena de la segunda mitad. Mira las transiciones cuadro a cuadro. Si dos porcentajes deben sumar 100, comprueba también las cifras transitorias. Ocúltalas hasta que cierren o calcula una a partir de la otra. Revisa que ningún texto se recorte ni quede un cuadro congelado. Compara cada gráfico con los ejemplos del estilo y con las otras piezas de la tanda. Si es la misma escena con otro objeto, rehazla desde la idea anotada en `PROYECTO.md`.
+Incluye unos segundos antes y después del tramo difícil en la prueba. Por ejemplo, para una composición SDR a 30 fps, `hyperframes render . --start 8 --end 13 --workers 1 --output prueba.mp4`. Mira la prueba con sonido si lo hay. Corrige y repite antes de renderizar el video completo. En trabajos largos prueba también una escena de la segunda mitad. Mira las transiciones cuadro a cuadro. Si dos porcentajes deben sumar 100, comprueba también las cifras transitorias. Ocúltalas hasta que cierren o calcula una a partir de la otra. Revisa que ningún texto se recorte ni quede un cuadro congelado. Compara cada gráfico con los ejemplos del estilo y con las otras piezas de la tanda. Si es la misma escena con otro objeto, rehazla desde la idea anotada en `PROYECTO.md`.
 
 Si hay sonido, escucha cada canal del original y mide de nuevo el audio ya codificado. Compara sonoridad y pico real con el objetivo. Si hay saturación (clipping), localiza el minuto, revisa si otra pista conserva la señal y corrige la mezcla. Bajar el volumen no recupera lo perdido en la grabación. Anota dónde se sigue oyendo.
 
 ## Cuando te piden un cambio
 
-Lee [correcciones.md](correcciones.md) antes de tocar una versión que alguien ya vio, de cambiar solo el sonido, un subtítulo o una animación de un vídeo largo, o de preparar variantes.
+Lee [correcciones.md](correcciones.md) antes de tocar una versión que alguien ya vio, de cambiar solo el sonido, un subtítulo o una animación de un video largo, o de preparar variantes.
 
 ## Antes de entregar
 

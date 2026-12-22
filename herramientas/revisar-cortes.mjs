@@ -14,7 +14,7 @@ Prepara material para revisar cada corte de la exportación, y también el prime
 el último cuadro. No decide nada ni certifica que alguien lo haya mirado.
 
 Obligatorios:
-  --video RUTA       vídeo exportado (local). Tiene que ser de cuadros constantes (CFR).
+  --video RUTA       video exportado (local). Tiene que ser de cuadros constantes (CFR).
   --cortes LISTA     segundos de la exportación, separados por coma y con punto decimal.
                      Vacío (--cortes "") para un solo plano. El 0 es el primer cuadro.
   --salida CARPETA   carpeta nueva. Si ya existe, no se toca nada.
@@ -128,10 +128,10 @@ const sonda = await correr("ffprobe", [
   "-of", "json", `file:${video}`,
 ]);
 if (sonda.falta) fallar("no encuentro ffprobe. Instala FFmpeg y déjalo en el PATH.");
-if (sonda.codigo !== 0) fallar(`ffprobe no pudo leer el vídeo: ${sonda.stderr.trim()}`);
+if (sonda.codigo !== 0) fallar(`ffprobe no pudo leer el video: ${sonda.stderr.trim()}`);
 const info = JSON.parse(sonda.stdout.toString("utf8"));
 const vs = info.streams.find((s) => s.codec_type === "video" && !s.disposition?.attached_pic);
-if (!vs) fallar("el archivo no tiene vídeo.");
+if (!vs) fallar("el archivo no tiene video.");
 const pistasAudio = info.streams.filter((s) => s.codec_type === "audio");
 const as = pistasAudio[0] ?? null;
 const fraccion = (t) => {
@@ -143,14 +143,14 @@ const Fmedio = fraccion(vs.avg_frame_rate);
 const s0 = Number(vs.start_time) || 0;
 const inicioContenedor = Number(info.format.start_time) || 0;
 const durVideo = Number(vs.duration) || Number(info.format.duration) || 0;
-if (!(F > 0) || !(durVideo > 0)) fallar("no pude leer los cuadros por segundo o la duración del vídeo.");
+if (!(F > 0) || !(durVideo > 0)) fallar("no pude leer los cuadros por segundo o la duración del video.");
 let N = Number.parseInt(vs.nb_frames, 10);
 const cuadrosDe = Number.isFinite(N) && N > 0 ? "nb_frames" : "duracion";
 if (cuadrosDe === "duracion") N = Math.round(durVideo * F);
 const cfrMeta = Math.abs(Fmedio - F) / F < 0.001 && Math.abs(N - durVideo * F) <= 1.5;
 if (!cfrMeta) {
   fallar(
-    `el vídeo no parece de cuadros constantes (fps nominal ${vs.r_frame_rate}, promedio ${vs.avg_frame_rate}, ` +
+    `el video no parece de cuadros constantes (fps nominal ${vs.r_frame_rate}, promedio ${vs.avg_frame_rate}, ` +
       `${N} cuadros en ${durVideo} s). Este auxiliar solo garantiza precisión en CFR: reexporta a fps constante.`,
   );
 }
@@ -167,7 +167,7 @@ for (const [tipo, valores] of Object.entries(pedidas)) {
     const k = Math.round(x);
     const nombre = `--${tipo === "corte" ? "cortes" : tipo === "duda" ? "dudas" : "audio"} ${m}`;
     if (m <= previo) fallar(`${nombre}: cada lista tiene que ir en orden creciente y sin repetir.`);
-    if (k <= 0 || k >= N) fallar(`${nombre} queda fuera del vídeo (0 a ${seg(N / F)} s, sin incluir los extremos, que siempre se preparan).`);
+    if (k <= 0 || k >= N) fallar(`${nombre} queda fuera del video (0 a ${seg(N / F)} s, sin incluir los extremos, que siempre se preparan).`);
     previo = m;
     const id = `${tipo}-${String(i + 1).padStart(2, "0")}`;
     const desvio = Math.round((x - k) * 1000) / 1000;
@@ -459,7 +459,7 @@ for (const m of marcas) {
 }
 const global = as ? await audioGlobal() : null;
 if (global?.error) avisos.push(`no se pudo medir el audio completo: ${global.error}`);
-if (pistasAudio.length > 1) avisos.push(`el vídeo tiene ${pistasAudio.length} pistas de audio; se usó la primera.`);
+if (pistasAudio.length > 1) avisos.push(`el video tiene ${pistasAudio.length} pistas de audio; se usó la primera.`);
 for (const r of resultados) for (const a of r.avisos) avisos.push(`${r.id}: ${a}`);
 
 const cobertura = {
@@ -518,7 +518,7 @@ const resumen = [
   `Marcas completas: ${cobertura.marcas_completas} de ${resultados.length} (inicio, fin y ${resultados.length - 2} marcas) · ${cobertura.fotogramas} fotogramas · ${cobertura.clips} clips, ${cobertura.clips_con_sonido} con sonido.`,
 ];
 if (global && !global.error) resumen.push(`Audio completo: ${global.sonoridad_integrada_lufs} LUFS, pico verdadero ${global.pico_verdadero_dbtp} dBTP.`);
-if (!as) resumen.push("El vídeo no tiene sonido.");
+if (!as) resumen.push("El video no tiene sonido.");
 resumen.push(avisos.length ? `${avisos.length} avisos (ver informe).` : "Sin avisos. Falta mirar y escuchar el material: el informe no lo reemplaza.");
 process.stdout.write(`${resumen.join("\n")}\n`);
 for (const a of avisos) process.stderr.write(`AVISO: ${a}\n`);

@@ -1,4 +1,4 @@
-// Prueba de punta a punta: crea un vídeo, una capa transparente y sonido, los monta con
+// Prueba de punta a punta: crea un video, una capa transparente y sonido, los monta con
 // HyperFrames y comprueba cada cuadro y la sincronía. No usa cuentas ni material tuyo.
 // Con --guardar conserva los archivos para verlos.
 import { strict as assert } from "node:assert";

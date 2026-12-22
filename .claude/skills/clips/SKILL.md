@@ -24,8 +24,8 @@ Si hay varias grabaciones o piden una tanda grande, no edites nada hasta que eli
 Pide a la persona que cree una clave (Settings > API Access) y la guarde como variable de entorno `FATHOM_API_KEY`. Nunca en el chat ni en un archivo del proyecto. Con la cabecera `X-Api-Key`:
 
 - Listar llamadas: `GET https://api.fathom.ai/external/v1/meetings`.
-- Transcripción: `GET https://api.fathom.ai/external/v1/recordings/{recordingId}/transcript`. Basta para proponer clips sin bajar el vídeo.
-- Vídeo: `POST https://api.fathom.ai/external/v1/recordings/{recordingId}/download`, después `GET https://api.fathom.ai/external/v1/recordings/{recordingId}/downloads/{downloadId}` hasta que esté listo, y baja el MP4 de la URL que devuelve. No guardes esa URL.
+- Transcripción: `GET https://api.fathom.ai/external/v1/recordings/{recordingId}/transcript`. Basta para proponer clips sin bajar el video.
+- Video: `POST https://api.fathom.ai/external/v1/recordings/{recordingId}/download`, después `GET https://api.fathom.ai/external/v1/recordings/{recordingId}/downloads/{downloadId}` hasta que esté listo, y baja el MP4 de la URL que devuelve. No guardes esa URL.
 
 ## Busca en el original
 

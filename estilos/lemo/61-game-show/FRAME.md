@@ -4,7 +4,7 @@ name: Lemo Opuscar 61 · Concurso rítmico en escena
 category: animated
 formats: ["16:9", "9:16"]
 description: "Cronologías, comparativas y resúmenes del año montados como un plató de concurso rítmico en diseño plano: focos geométricos, marcador superior, carril de notas al compás y boletín final con medalla."
-avoidFor: Relatos solemnes, documentales dramáticos o vídeos sin estructura de hitos, rondas o puntuación.
+avoidFor: Relatos solemnes, documentales dramáticos o videos sin estructura de hitos, rondas o puntuación.
 colors:
   ground: "#13172B"
   ink: "#F8FAFC"
@@ -98,7 +98,7 @@ scenes:
     recipe: Coloca tres tarjetas de distinto color (turquesa, oro, rosa) botando por turno en cada golpe de compás sobre el mismo carril rítmico inferior.
   - id: boletin-final
     kind: graphic
-    when: Al cerrar el vídeo con las métricas de resumen y una nota global memorable.
+    when: Al cerrar el video con las métricas de resumen y una nota global memorable.
     recipe: Reemplaza el carril por un panel con borde dorado, tres barras horizontales de porcentaje animadas a la izquierda y una medalla circular gigante con la calificación (`S`, `A+` o `98 %`) a la derecha.
 surfaces:
   background: solid

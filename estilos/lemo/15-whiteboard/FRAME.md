@@ -103,7 +103,7 @@ Explicar un concepto, embudo o principio científico como el mejor profesor dela
 ## Cuándo usarlo y cuándo evitarlo
 
 - **Usos recomendados:** cursos online, explicaciones de negocio y marketing, divulgación científica, tutoriales conceptuales de 1 a 5 minutos.
-- **Evitar en:** vídeos de moda, gastronomía sensorial o relatos poéticos.
+- **Evitar en:** videos de moda, gastronomía sensorial o relatos poéticos.
 
 ## Composición, movimiento y transiciones
 

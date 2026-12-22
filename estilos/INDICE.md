@@ -1,6 +1,6 @@
 # Índice de estilos
 
-Generado con `node herramientas/estilos.mjs`. No lo edites a mano. «Grabado» es para vídeo con cámara y «animado» para piezas dibujadas desde cero. Los estilos propios están en `estilos/propios/` y no aparecen aquí.
+Generado con `node herramientas/estilos.mjs`. No lo edites a mano. «Grabado» es para video con cámara y «animado» para piezas dibujadas desde cero. Los estilos propios están en `estilos/propios/` y no aparecen aquí.
 
 ## Base
 
@@ -11,10 +11,10 @@ Puntos de partida sin muestra. Sus valores son estimaciones.
 | `base/diagramas-en-blanco` | Diagramas en blanco | animado | 16:9 | Una idea por pantalla, con trazos simples y títulos cortos. Puede usarse sin narración o como apoyo de una clase. |
 | `base/dinamico-con-pruebas` | Dinámico con Pruebas | grabado | 9:16 | Reel rápido a cámara que muestra la prueba de cada afirmación en pantalla. Para resultados, casos, comparaciones y ofertas. |
 | `base/editorial-minimalista-animado` | Editorial Minimalista Animado | animado | 9:16 | Reel animado sobre papel con cuadrícula, tres tonos, sans y serif itálica, combinado con tramos a cámara. Para explicar una idea con calma y diseño cuidado. |
-| `base/formacion-youtube-sobrio` | Formación / YouTube Sobrio | grabado | 16:9 | Clase o vídeo largo horizontal con una persona y pantalla compartida. Para formaciones, tutoriales y explicaciones de más de 3 minutos. |
+| `base/formacion-youtube-sobrio` | Formación / YouTube Sobrio | grabado | 16:9 | Clase o video largo horizontal con una persona y pantalla compartida. Para formaciones, tutoriales y explicaciones de más de 3 minutos. |
 | `base/talking-head-editorial` | Talking-Head Editorial | grabado | 9:16 | Reel de una persona hablando a cámara con subtítulos sobrios y un solo acento. Para educar, opinar o contar un caso con autoridad tranquila. |
 | `base/tipografia-cinetica` | Tipografía Cinética | animado | 9:16 | Reel donde el texto es la imagen, con palabras gigantes que entran al ritmo de la voz sobre fondo negro. Para frases fuertes, manifiestos y ganchos. |
-| `base/vsl-conversion` | VSL Conversión | grabado | 16:9 | Vídeo de ventas horizontal con subtítulos siempre visibles y pruebas en pantalla. Para páginas de venta, webinars cortos y anuncios largos. |
+| `base/vsl-conversion` | VSL Conversión | grabado | 16:9 | Video de ventas horizontal con subtítulos siempre visibles y pruebas en pantalla. Para páginas de venta, webinars cortos y anuncios largos. |
 
 ## Lemo Opuscar
 
@@ -25,7 +25,7 @@ Adaptaciones al español inspiradas en [Lemo-Opuscar](https://github.com/lemomo-
 | `lemo/01-caption-news` | Noticias con subtítulos | grabado | 16:9 · 9:16 | Crónica breve de datos y actualidad pensada para entenderse con el sonido apagado: rótulos de alto contraste, cifra resaltada en caja amarilla y tarjetas de prueba. |
 | `lemo/02-newsreel` | Noticiero años 20 | grabado | 16:9 · 9:16 | Crónica histórica con estética de nitrato de los años veinte: sepia plateado a 16 fps, intertítulos ornamentales Art Déco, rayas de proyector y cierre en iris. |
 | `lemo/03-countdown` | Cuenta atrás en mosaico | grabado | 16:9 · 9:16 | Cuenta atrás en tiempo real sin cortes que se abre de una cámara central a un mosaico de 9 señales de telemetría y vuelve a fundirse en un único plano en el instante cero. |
-| `lemo/04-city-symphony` | Sinfonía urbana | grabado | 16:9 · 9:16 | Montaje musical urbano en time-lapse cortado a compás exacto: estelas de luz, columnas sincronizadas por pulso y comparativas paralelas entre pasado y presente. |
+| `lemo/04-city-symphony` | Sinfonía urbana | grabado | 16:9 · 9:16 | Montaje musical urbano en time-lapse cortado a compás exacto: rastros de luz, columnas sincronizadas por pulso y comparativas paralelas entre pasado y presente. |
 | `lemo/05-visual-investigation` | Investigación visual | grabado | 16:9 · 9:16 | Reconstrucción forense que cruza varias fuentes documentales (planos, registros y mapas) sobre un único reloj maestro inferior hasta señalar el punto exacto. |
 | `lemo/06-kino-montage` | Montaje constructivista | grabado | 16:9 · 9:16 | Montaje dialéctico inspirado en el cartel constructivista: cuñas diagonales rojas, blanco y negro de alto contraste, tipografía condensada y cortes secos de choque. |
 | `lemo/07-telestrator` | Pizarra táctica deportiva | grabado | 16:9 · 9:16 | Análisis deportivo televisivo sobre plano real: congelado de jugada, foco amarillo al jugador, flechas cian de desmarque, pantalla dividida con radar 2D y mapa de remates. |
