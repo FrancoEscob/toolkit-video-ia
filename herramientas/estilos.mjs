@@ -43,7 +43,7 @@ const captions = z.strictObject({
       .array(z.enum(["color", "weight", "scale", "italic-serif", "underline", "highlight-box"]))
       .min(1)
       .max(3),
-  }),
+  }).nullable(), // null: el estilo no destaca palabras
   entrance: z.strictObject({
     kind: z.enum(["none", "fade", "rise", "pop", "rise-fade-blur", "slide", "typewriter"]),
     ms: z.number().int().min(0).max(1500),
@@ -164,7 +164,7 @@ const esquema = z
     checkFormats("rhythm", fm.rhythm);
     if (fm.captions) {
       checkFormats("captions.position", fm.captions.position);
-      const [a, b] = fm.captions.emphasis.rate.split("/").map(Number);
+      const [a, b] = (fm.captions.emphasis?.rate ?? "1/2").split("/").map(Number);
       if (!a || !b || a >= b) issue(["captions", "emphasis", "rate"], "Usa una fracción entre 0 y 1.");
       const [min, max] = fm.captions.grouping.words;
       if (min > max) issue(["captions", "grouping", "words"], "El mínimo de palabras supera el máximo.");

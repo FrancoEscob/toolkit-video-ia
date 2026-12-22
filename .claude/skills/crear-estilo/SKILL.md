@@ -110,7 +110,7 @@ Cómo se ve la comparación (dos columnas, una línea que baja, un objeto que se
 
 Usa las mismas claves de formato en `rhythm` y, si hay subtítulos, en `captions.position` para cada orientación declarada (`9:16`, `16:9`). En `measured` y `estimated` pon rutas existentes sin solaparlas. Para `animated` incluye además `surfaces`, `audio.musicUnderAnimation` y al menos dos `scenes` con `id` único, `kind`, `when` y `recipe`. En `recipe` escribe la función y los límites de la escena, no un objeto concreto.
 
-Sin voz, omite la transcripción y diferencia los títulos de los subtítulos. Escribe `captions: null` cuando no lleve subtítulos y `musicUnderVoiceDb: null` dentro de `audio` si no se mezcla música bajo una voz. Omite esas rutas en `measured` y `estimated`.
+Sin voz, omite la transcripción y diferencia los títulos de los subtítulos. Escribe `emphasis: null` dentro de `captions` si los subtítulos no destacan palabras, `captions: null` cuando no lleve subtítulos y `musicUnderVoiceDb: null` dentro de `audio` si no se mezcla música bajo una voz. Omite esas rutas en `measured` y `estimated`.
 
 ## Guárdalo en la biblioteca
 
