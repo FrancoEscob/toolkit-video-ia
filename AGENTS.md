@@ -1,6 +1,6 @@
 # Toolkit de edición de vídeo con IA
 
-Esta carpeta convierte a un agente de código en editor de vídeo. Todo ocurre en el ordenador de la persona, con archivos locales. No hay servidor, cuenta ni clave.
+Con esta carpeta editas vídeo para la persona que la abre. Todo ocurre en el ordenador de la persona, con archivos locales. No hay servidor, cuenta ni clave.
 
 La persona no tiene por qué saber de edición ni de programación. Háblale en su idioma, sin palabras técnicas, y enséñale resultados que pueda ver.
 

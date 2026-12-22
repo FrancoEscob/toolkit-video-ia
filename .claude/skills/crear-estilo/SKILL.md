@@ -115,4 +115,5 @@ Sin voz, omite la transcripción y diferencia los títulos de los subtítulos. E
 1. Comprueba la ficha con `node herramientas/estilos.mjs --validar estilos/propios/<estilo>/FRAME.md` y corrige lo que señale.
 2. Deja a su lado `portada.jpg` (1280 px de ancho) y `muestra.mp4` (hasta 8 segundos) sacadas de tu prueba, nunca de la referencia.
 3. Ejecuta `node herramientas/estilos.mjs`. El estilo aparece en `estilos/galeria.html`, dentro de «Mis estilos».
-4. Dile a la persona cómo se llama y cómo pedirlo la próxima vez.
+4. Si lo quiere para todos sus vídeos, escribe en `estilos/propios/PREDETERMINADO.md` la carpeta del estilo y cuándo se aplica (por ejemplo, solo en vertical).
+5. Dile a la persona cómo se llama y cómo pedirlo la próxima vez.
